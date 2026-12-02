@@ -31,7 +31,7 @@ function walkPractice(){
  body+='<h3>Work through the situation</h3>'+ordered(p.prompts);
  if(p.decisions)body+='<h3>Which response seems most appropriate?</h3><div class="option-list">'+p.decisions.map((x,i)=>radio('decision',String(i),state.notes['walk-decision']||'',x,'')).join('')+'</div>';
  body+=note('walk-practice',state.focus==='give'?'Rehearse your point — what would you say?':state.focus==='receive'?'Rehearse your response — what would you ask or consider?':state.focus==='seek'?'Draft a focused question — what would you ask?':'Optional note — what is your reasoning?','You can write a few words, a possible question or a short version of what you might say.');
- body+=details('Practise it aloud or with someone, if useful','<p>Try saying the point or question in your own words. You can rehearse privately, imagine how the other person might respond or ask someone you trust to be a sounding board. Involving another person is optional; the guide must work without them.</p>');
+ body+=details('Practise it aloud or with someone, if useful','<p>Try saying the point or question in your own words. You can rehearse privately, imagine how the other person might respond or ask someone you trust to be a sounding board. Involving another person is optional; the guide must work without them.</p>');body+=details('Other ways to practise','<p>If you are not ready to rehearse a conversation, you can observe an ordinary feedback exchange where appropriate, revisit a recent moment and rehearse a different response, or practise only one part such as clarifying a point. Do not intrude or create an artificial exchange.</p>');
  return body;
 }
 function render(){
