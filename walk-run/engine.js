@@ -10,7 +10,7 @@ let state=blank(),saveTimer=null;
 function persist(){state.updated=new Date().toISOString();try{localStorage.setItem(KEY,JSON.stringify(state));$('#save-status').textContent='Saved on this device'}catch(e){$('#save-status').textContent='Could not save — export a backup'}}
 function restore(){
  const saved=parse(localStorage.getItem(KEY)||'');
- if(saved&&saved.version===2)state={...blank(),...saved,notes:{...(saved.notes||{})},checks:{...(saved.checks||{})},ratings:{...(saved.ratings||{})}};
+ if(saved&&saved.version===2){state={...blank(),...saved,notes:{...(saved.notes||{})},checks:{...(saved.checks||{})},ratings:{...(saved.ratings||{})}};if(!Number.isInteger(saved.walkAttempt)){state.walkAttempt=1;state.walkAttemptUsed=false;state.walkRealApplications=0;for(const key of ['walk-situation','walk-practice','walk-reflection'])if(state.notes[key]&&!state.notes[key+'-1'])state.notes[key+'-1']=state.notes[key];}}
  if(!state.crawl){const legacy=parse(localStorage.getItem('iaw.make-feedback-useful.textfirst-notes.v0.9')||'')||{};const older=parse(localStorage.getItem('iaw.make-feedback-useful.prototype.v1')||'')||{};const f=older.fields||{};const imported={workplace:legacy['workplace-observation']||'',focus:legacy['personal-focus']||f.focus||'',value:legacy['personal-value']||''};if(imported.workplace||imported.focus||imported.value)state.crawl=imported;}
 }
 function note(id,label,placeholder){return '<label class="field"><span>'+esc(label)+'</span><textarea rows="3" data-note="'+esc(id)+'" placeholder="'+esc(placeholder||'A short conclusion is enough')+'">'+esc(state.notes[id]||'')+'</textarea></label>'}
