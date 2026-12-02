@@ -2,7 +2,7 @@
 const C=window.FeedbackJourney;
 if(!C){document.getElementById('app').innerHTML='<p>The journey content could not be loaded. Please refresh.</p>';return;}
 const KEY='iaw.walk-run.make-feedback-useful.v1';
-const blank=()=>({version:1,stage:'walk-start',focus:'notice',notes:{},reflections:{},attempts:[],runFocus:'repeat',nextChoice:'',updated:null});
+const blank=()=>({version:1,stage:'walk-start',focus:'notice',notes:{},reflections:{},attempts:[],runFocus:'repeat',nextChoice:'',jobAidReturn:'walk-prepare',updated:null});
 let state=blank(),saveTimer=null;
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -52,7 +52,7 @@ else if(stage==='run-next')html=shell('Run · next steps',C.run.next.title,'Choo
 '<div class="option-list">'+C.run.next.options.map((x,i)=>'<label class="option"><input type="radio" name="next-choice" value="'+i+'" '+(String(i)===state.nextChoice?'checked':'')+'><span>'+esc(x)+'</span></label>').join('')+'</div>'+field('next-step-note','Optional note — what will you do next?'),
 'run-evaluation','complete','Finish');
 else if(stage==='job-aid')html=shell('Point-of-work reference',C.jobAid.title,'Use this before, during if practical, or shortly after a feedback situation.',
-'<div class="two-col"><section class="card"><h3>If you are thinking about giving feedback</h3>'+C.jobAid.giving.map(x=>'<p><strong>'+esc(x.heading)+'</strong><br>'+esc(x.text)+'</p>').join('')+'</section><section class="card"><h3>If you are receiving feedback</h3>'+C.jobAid.receiving.map(x=>'<p><strong>'+esc(x.heading)+'</strong><br>'+esc(x.text)+'</p>').join('')+'</section></div><div class="callout"><strong>Seeking feedback deliberately</strong><p>'+esc(C.jobAid.seeking)+'</p></div><p><strong>After a feedback situation that mattered:</strong> What happened? What did I learn? What will I keep or change next time?</p>'+buttons(stage==='walk-prepare'?'walk-prepare':'run-guidance','walk-prepare','Back to my journey'),
+'<div class="two-col"><section class="card"><h3>If you are thinking about giving feedback</h3>'+C.jobAid.giving.map(x=>'<p><strong>'+esc(x.heading)+'</strong><br>'+esc(x.text)+'</p>').join('')+'</section><section class="card"><h3>If you are receiving feedback</h3>'+C.jobAid.receiving.map(x=>'<p><strong>'+esc(x.heading)+'</strong><br>'+esc(x.text)+'</p>').join('')+'</section></div><div class="callout"><strong>Seeking feedback deliberately</strong><p>'+esc(C.jobAid.seeking)+'</p></div><p><strong>After a feedback situation that mattered:</strong> What happened? What did I learn? What will I keep or change next time?</p>'+buttons(null,null),
 null,null);
 else if(stage==='complete')html=shell('Your development summary','Your next useful step', 'The purpose is not to finish a guide; it is to recognise what you can now do and decide what would be useful next.',
 '<div class="callout"><p><strong>Your chosen focus:</strong> '+esc(C.walk.focus.options.find(x=>x.id===state.focus)?.title||'Not recorded')+'</p><p><strong>Your next direction:</strong> '+esc(C.run.next.options[Number(state.nextChoice)]||'Not selected')+'</p></div><p>You can continue using feedback in normal work. Return to this guide if your needs change or you want to strengthen another aspect.</p>'+field('final-summary','Optional personal summary — what do you want to remember?')+'<div class="actions">'+nav('run-start','Review Run',true)+nav('data','Save or export my work')+'</div>',
@@ -61,7 +61,7 @@ else if(stage==='data')html=dataView();
 $('#main').innerHTML=html;$('#main').focus({preventScroll:true});updateNav();
 }
 function updateNav(){
-document.querySelectorAll('[data-stage]').forEach(b=>b.addEventListener('click',()=>setStage(b.dataset.stage)));
+document.querySelectorAll('[data-stage]').forEach(b=>{if(b.dataset.stage===state.stage)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.addEventListener('click',()=>{if(b.dataset.stage==='job-aid')state.jobAidReturn=state.stage;setStage(b.dataset.stage);});});
 document.querySelectorAll('[data-note]').forEach(el=>{el.addEventListener('input',()=>{state.notes[el.dataset.note]=el.value;scheduleSave();});});
 document.querySelectorAll('input[name="focus"]').forEach(el=>el.addEventListener('change',()=>{state.focus=el.value;persist();}));
 document.querySelectorAll('input[name="next-choice"]').forEach(el=>el.addEventListener('change',()=>{state.nextChoice=el.value;persist();}));
