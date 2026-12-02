@@ -25,10 +25,10 @@ function radio(name,value,current,label,detail){return '<label class="option"><i
 function routeLabel(){const x=C.walk.choices.find(x=>x.id===state.focus);return x?x.title:'Judge whether feedback would help'}
 function walkPractice(){
  const p=C.walk.practice[state.focus];let body='<div class="callout"><strong>Protected practice</strong><p>You are rehearsing, not starting the real conversation. Use your own situation or the example. It is fine to work through only the part that matters to you.</p></div>';
- if(state.focus==='give')body+='<div class="example"><strong>Example from the guide</strong><p>'+esc(p.example)+'</p></div>';
+ if(state.focus==='give')body+='<div class="example"><strong>Example from the guide</strong><p>'+esc(p.example)+'</p><p><strong>Reinforcing feedback matters too</strong><br>'+esc(p.reinforcingExample)+'</p></div>';
  if(state.focus==='receive')body+='<div class="example"><strong>Example to rehearse</strong><p>'+esc(p.example)+'</p></div>';
  if(state.focus==='seek')body+='<div class="example"><strong>Possible questions</strong>'+ordered(p.examples)+'</div>';
- body+='<h3>Work through the situation</h3>'+ordered(p.prompts);
+ body+=details('Four functions to keep in view','<ol><li><strong>Judge the opportunity.</strong> Is feedback genuinely useful, evidenced, proportionate and appropriate for ordinary peer dialogue?</li><li><strong>Make the information usable.</strong> Be specific about the work or behaviour and its effect; when seeking, ask a focused question of a relevant source.</li><li><strong>Make sense of the information together.</strong> Clarify, separate observation from interpretation, test assumptions and allow disagreement.</li><li><strong>Decide what follows.</strong> Reinforce, adjust, test, clarify, seek more evidence, take no action or use another route.</li></ol><p>These are connected functions, not a rigid script or a sequence every conversation must follow.</p>');\n body+='<h3>Work through the situation</h3>'+ordered(p.prompts);
  if(p.decisions)body+='<h3>Which response seems most appropriate?</h3><div class="option-list">'+p.decisions.map((x,i)=>radio('decision',String(i),state.notes['walk-decision']||'',x,'')).join('')+'</div>';
  body+=note('walk-practice',state.focus==='give'?'Rehearse your point — what would you say?':state.focus==='receive'?'Rehearse your response — what would you ask or consider?':state.focus==='seek'?'Draft a focused question — what would you ask?':'Optional note — what is your reasoning?','You can write a few words, a possible question or a short version of what you might say.');
  body+=details('Practise it aloud or with someone, if useful','<p>Try saying the point or question in your own words. You can rehearse privately, imagine how the other person might respond or ask someone you trust to be a sounding board. Involving another person is optional; the guide must work without them.</p>');body+=details('Other ways to practise','<p>If you are not ready to rehearse a conversation, you can observe an ordinary feedback exchange where appropriate, revisit a recent moment and rehearse a different response, or practise only one part such as clarifying a point. Do not intrude or create an artificial exchange.</p>');
@@ -77,7 +77,7 @@ function render(){
  }
  root.innerHTML=h;root.focus({preventScroll:true});wire();updateNavigation();
 }
-function updateNavigation(){document.querySelectorAll('[data-stage]').forEach(b=>{if(b.dataset.stage===state.stage)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.addEventListener('click',()=>{if(b.dataset.stage==='job-aid')state.jobAidReturn=state.stage;setStage(b.dataset.stage)})})}
+function updateNavigation(){document.querySelectorAll('[data-stage]').forEach(b=>{if(b.dataset.stage===state.stage)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.onclick=()=>{if(b.dataset.stage==='job-aid')state.jobAidReturn=state.stage;setStage(b.dataset.stage)}})}
 function wire(){
  document.querySelectorAll('[data-note]').forEach(el=>el.addEventListener('input',()=>{state.notes[el.dataset.note]=el.value;scheduleSave()}));
  document.querySelectorAll('input[data-focus]').forEach(el=>el.addEventListener('change',()=>{state.focus=el.value;persist();render()}));
