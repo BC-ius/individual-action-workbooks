@@ -1,144 +1,128 @@
 window.FeedbackJourney = {
   title: "Make Feedback Useful",
-  subtitle: "Walk and Run · from first use to confident judgement",
-  version: "0.1.0",
-  intro: "You have explored what useful feedback involves. The next step is to use it in ordinary work, learn from what happens and become more confident in deciding when feedback will help.",
-  reasonPrompt: "Keep in view the difference you wanted to make when you began this guide. You can change your focus as you learn more.",
+  subtitle: "Walk and Run · from protected practice to confident use in work",
+  version: "0.2.0",
+  source: "Make-Feedback-Useful-Version-5.3.docx and the approved Make Feedback Useful Knowledge Asset",
+  intro: "The aim is not more feedback. It is better judgement about when feedback is useful, clearer information when it is exchanged, and better decisions about what follows.",
   walk: {
     title: "Walk",
-    strap: "Build your ability to use feedback well",
-    purpose: "Walk is where you begin using the approach deliberately. Start with genuine, manageable situations and give yourself room to notice what happens. You do not need to master every aspect before you begin.",
-    transition: "Carry forward the feedback situation or pattern you identified earlier, and the difference you hoped better use of feedback would make. You do not need to repeat the earlier reflection.",
-    focus: {
-      title: "Choose a useful starting focus",
-      task: "Choose the aspect that would make the most useful difference in your next few feedback situations. You can change focus as you gain experience.",
-      options: [
-        {id:"notice", title:"Notice when feedback would help", detail:"Recognise a contribution worth reinforcing, a useful improvement, or a situation where feedback is unnecessary or another route is better."},
-        {id:"clear", title:"Make the point clear", detail:"Use a specific example and explain what difference it made. Use Situation–Behaviour–Impact when it helps you organise the message."},
-        {id:"receive", title:"Understand feedback before judging it", detail:"Listen, clarify what the person means, consider the evidence and decide what the information warrants. Receiving does not mean automatic agreement."},
-        {id:"seek", title:"Seek a useful perspective", detail:"Choose someone who has actually seen, used or experienced the relevant work. Ask a focused question rather than a general request for feedback."}
-      ]
+    strap: "Practise before you use it in work",
+    purpose: "Walk gives you a protected, manageable opportunity to rehearse the thinking and behaviour involved in using feedback well. You can work with a realistic situation from your own job, try out a response privately, notice what could be misunderstood and refine your approach before you use it with a colleague.",
+    value: "You can slow the situation down, try different ways of handling it and build familiarity without putting a real working relationship under unnecessary pressure. The practice should still feel relevant to the work you actually do.",
+    choices: [
+      {id:"judge",title:"Judge whether feedback would help",detail:"Separate what you know from what you are assuming. Decide whether to speak, wait, find out more, let it go or use another route."},
+      {id:"give",title:"Give information clearly",detail:"Make a point specific and understandable, explain why it matters where useful, and leave room for the other person's perspective."},
+      {id:"receive",title:"Understand and evaluate feedback",detail:"Hear the point, clarify what is meant, consider the source and evidence, then decide what deserves action."},
+      {id:"seek",title:"Seek a useful perspective",detail:"Choose someone who can know about the work and ask a focused question that makes useful information easier to provide."}
+    ],
+    situations: {
+      own: "Use a recent or anticipated moment from your own work. It might involve a handover, shared task, meeting, presentation, decision, customer interaction or recurring working relationship.",
+      sample: "A handover does not make clear what is complete and what is still open. You spend time rechecking work and one outstanding action is picked up late. You have useful information for the colleague who prepared the handover, but you are not sure how to raise it.",
+      sharedPicture: "A colleague changes a piece of shared work shortly before it is due, creating rework for you. You raise the late change. They explain that new information only became available that morning and acting earlier would have meant using information they knew was incomplete. The disruption you experienced is real, but your first explanation for why it happened was incomplete."
     },
-    opportunity: {
-      title:"Find a genuine opportunity",
-      task:"In normal work, look for a worthwhile and manageable opportunity connected to your focus. Do not invent a conversation or create a feedback quota.",
-      prompts:[
-        "What happened, or what work is coming up?",
-        "Would feedback genuinely help the person, the shared work or your own understanding?",
-        "Do I have enough direct knowledge to contribute, or is there someone better placed?",
-        "Is this suitable for ordinary colleague dialogue, and is the timing reasonably safe?",
-        "If not now, what would make it appropriate—or is another route better?"
-      ],
-      support:"A straightforward reinforcing comment may be a useful first attempt: identify what the colleague did and why it helped. As you gain experience, notice specific, low-consequence improvements that could help shared work. Choose what is genuinely manageable for you; positive feedback is not automatically easier for everyone."
+    practice: {
+      judge: {
+        task:"Rehearse the decision before deciding what to say. Use your own situation or the example you selected. You are not committing to a conversation.",
+        prompts:["What actually happened? What did you directly see, hear or experience?","What are you interpreting, and what might you be assuming about the other person's intent?","Why does this matter? Is there a useful purpose beyond relieving irritation?","Do you have enough information and a perspective that is relevant?","Is this proportionate and suitable for ordinary colleague dialogue? Is the timing and route appropriate?"],
+        decisions:["Raise a clear, proportionate point","Wait for a better moment","Find out more before deciding","Let it go because feedback would not help","Use another route or seek appropriate support"]
+      },
+      give: {
+        task:"Rehearse a short point that would help the other person understand what happened and why it matters. It does not need to be a formal conversation or a complete script.",
+        prompts:["What happened? Identify the specific moment, task or piece of work.","What did the person do, or what was missing? Describe what you could actually observe.","What effect did it have on you, the work or others? Own this as an observed or experienced effect; do not claim to know intent.","Why does it matter, if that is not already clear? What would be useful next?","What might the other person know that you do not? How could you leave room for their perspective?"],
+        example:"When the handover did not show what was still open, I rechecked work that was already done and missed the outstanding action until later. Next time, can you flag what is complete and what still needs attention?",
+        test:["Could the other person understand what happened?","Could they understand the effect and why it matters?","Have I kept observation separate from assumptions about intent?","Is the point proportionate, and does it leave room for the other person's information?"]
+      },
+      receive: {
+        task:"Rehearse how you would respond if feedback arrived unexpectedly or was difficult to hear. Your first job is to understand the point, not to agree or disagree immediately.",
+        prompts:["Hear the whole point before responding. What is the person actually saying?","If something is unclear, what could you ask them to explain or illustrate?","What appears to be direct observation, and what is interpretation?","Does this person have a useful perspective on this issue? What context or other evidence might be missing?","What could you continue, adjust, test, investigate further or leave unchanged? Is this a decision you need to make now?"],
+        example:"A colleague says that your handover was difficult to use. Before explaining why it was written that way, you ask which part was unclear and what they needed to know. Their answer helps you distinguish a genuine omission from information they had not seen."
+      },
+      seek: {
+        task:"Prepare a request for a perspective you genuinely need. Avoid asking someone to comment on everything or simply reassure you.",
+        prompts:["What specific part of your work do you want to understand better?","Who has actually seen, used or experienced that part of the work, and can they offer a relevant perspective?","What focused question would make it easier for them to give useful information?","Would it help to ask them in advance to notice one specific aspect of an upcoming task? This is optional, not a requirement.","How will you consider the answer rather than automatically accepting it?"],
+        examples:["After a handover or shared task: “Was anything unclear about what was done, what was still open or what needed attention first?”","When somebody has used your work: “What, if anything, made this harder to use than it needed to be?”"]
+      }
     },
-    prepare: {
-      title:"Prepare only as much as the situation needs",
-      task:"Before a planned exchange, take a moment to separate what you know from what you are assuming. A brief comment may need very little preparation.",
-      giving:[
-        "Situation — which moment, task or piece of work are you referring to?",
-        "Behaviour — what did the person actually do? Keep this observable and specific.",
-        "Impact — what difference did it make, or what effect did you experience?"
-      ],
-      receiving:[
-        "Hear the whole point before responding. Ask what the person means or for an example if something is unclear.",
-        "Separate observation from interpretation. Consider whether the person has a useful perspective and whether other evidence supports or challenges the point.",
-        "Decide what to continue, adjust, test, clarify, investigate further or leave unchanged. You do not have to decide immediately."
-      ],
-      seeking:"Choose a person with relevant knowledge or experience and ask about something specific. For example: “Was anything unclear about what was done, what was still open or what needed attention first?”"
+    reflection: {
+      title:"Review your rehearsal",
+      prompts:["What did you notice when you slowed the situation down?","What part of your first response would you keep? What would you change?","What could the other person add, challenge or misunderstand?","What would help you recognise whether the point had been understood?","What, if anything, do you want to try in a real situation?"]
     },
-    apply: {
-      title:"Use it in real work",
-      task:"Put the guide down and use the relevant approach in a genuine situation. Start with a manageable opportunity. A decision not to give feedback can also be a valid application when it reflects sound judgement.",
-      guidance:[
-        "If giving feedback, make the point clearly and proportionately. Explain why it matters where useful, then allow the other person to add context or disagree.",
-        "If receiving feedback, focus first on understanding what is being communicated. You can evaluate it before deciding what to do.",
-        "If seeking feedback, ask a focused question of someone who can know the relevant work.",
-        "If the issue involves serious conduct, safety, harassment, discrimination, grievance or formal performance matters, use the appropriate organisational route rather than treating it as ordinary peer feedback."
-      ],
-      returnCue:"Return after the situation, when you have enough distance to think about what happened. If no suitable opportunity has arisen, wait for one; do not manufacture an experience to complete the guide."
-    },
-    reflect: {
-      title:"What did the experience teach you?",
-      task:"Think through the prompts that fit what happened. Record only the conclusion you want to carry forward; writing is optional.",
-      questions:[
-        "What happened, and what did I do—or decide not to do?",
-        "What did I learn about the situation or the other person's perspective?",
-        "What did I expect the response to be, and what actually happened?",
-        "Was my judgement about whether and how to use feedback sound?",
-        "What will I keep, change or notice next time?"
-      ],
-      noOpportunity:"If no suitable situation arose, return to choosing an opportunity and allow more time. If one arose but you did not use the approach, consider what got in the way and what might help next time."
-    },
-    handoff:"Walk is not a test that you pass. When you have made a start and can identify what you want to practise further, move into Run. You may continue improving the same approach during early Run."
+    handoff:"Walk is useful when it helps you prepare, rehearse or refine. It is not a compulsory gate. If you already feel ready and a suitable moment arises, you can move into Run. You can also return to Walk whenever further practice would help."
   },
   run: {
     title:"Run",
-    strap:"Make useful feedback part of normal work",
-    purpose:"Run shifts the emphasis towards using feedback appropriately and consistently in the flow of work. The aim is not to hold more formal feedback conversations. It is to recognise when an exchange would help, handle it well and use what you learn.",
-    loop:["Notice","Judge whether it would help","Exchange or seek useful information","Decide what to do","Learn and adapt"],
-    guidance:[
-      {title:"Repeat before you stretch", text:"After one useful attempt, the next step may be to handle a similar situation more consistently. Harder is not automatically better."},
-      {title:"Broaden when it makes sense", text:"Use the approach across different ordinary work situations, colleagues or types of feedback. You do not need equal amounts of giving, receiving and seeking."},
-      {title:"Increase challenge carefully", text:"As your judgement develops, you may handle greater ambiguity, disagreement or sensitivity—but only where the issue remains suitable for ordinary colleague dialogue and the risk is reasonable."},
-      {title:"Use less scaffolding when ready", text:"You may no longer need to think through every part of a structure. What matters is retaining the underlying judgement: purpose, evidence, clarity, dialogue and an appropriate response."},
-      {title:"Recognise when not to give feedback", text:"Not every imperfection needs a comment. A decision to wait, gather information, let something go or use another route may be the most useful response."}
-    ],
-    cycleTask:"When a feedback situation matters, take a short pause afterwards. You do not need to record every use. Select experiences that reveal something worth learning.",
-    application:{title:"Use feedback in the flow of work",task:"Continue using feedback selectively in genuine situations. You do not need to create opportunities, have equal experience of giving and receiving, or keep a record of every use.",steps:["Notice when an exchange of feedback would genuinely help. It may be giving, receiving, seeking or deciding not to give feedback.","Use the approach in a way that fits the situation. A brief comment, clarification or focused question may be enough.","After a situation that mattered, pause briefly: what happened, what did you learn and what will you keep or adjust?","Repeat in normal work. Build a pattern across several genuine situations before judging consistency or deliberately stretching the challenge."],return:"Return when you have enough experience to notice a pattern. If opportunities have been limited, keep using the approach where it helps and review later. Do not manufacture feedback situations to finish the guide."},
-    reviewQuestions:[
-      "What is becoming more consistent or natural?",
-      "Where do I still miss an opportunity, make assumptions or fall back into my usual response?",
-      "How well do I judge when feedback is worthwhile and appropriate?",
-      "How clearly do I communicate or understand the information?",
-      "How well do I decide what to do with it?",
-      "What will I keep or adjust in the next genuine situation?"
-    ],
-    evidence:[
-      "A contribution worth reinforcing was noticed and recognised specifically.",
-      "A point was made more clearly, with a specific example and a relevant effect.",
-      "A response or different perspective was understood rather than immediately dismissed.",
-      "A more useful source was chosen and asked a focused question.",
-      "An assumption was checked, a decision was adjusted or an appropriate decision not to act was made.",
-      "A change helped shared work—or revealed a problem that required another route."
-    ],
-    evaluation: {
-      title:"Look at what has changed",
-      task:"Use examples across your actual experience. This is your reflective judgement, not an objective competence assessment.",
-      questions:[
-        "What have I actually used—repeatedly, occasionally, partially or not yet?",
-        "What, if anything, has changed in how I notice, judge, give, receive or seek feedback?",
-        "Which real situations support that judgement?",
-        "What remains difficult, inconsistent or dependent on the circumstances?",
-        "What difference, if any, did my actions make to the work or people involved?",
-        "What is still uncertain, outside my control or better addressed through another route?"
-      ],
-      caution:"A pleasant exchange or immediate agreement does not prove that feedback was useful. A disappointing outcome does not by itself prove that your approach was poor. Distinguish what you did, what happened and what you can reasonably conclude."
+    strap:"Use feedback in meaningful real work",
+    purpose:"Run begins when you use the capability in genuine work. Start with a manageable moment that matters. Then learn from what happens, adjust or retain what worked, and use the approach again when other useful situations arise.",
+    application: {
+      task:"Choose a genuine, manageable “moment that matters” connected to the situation or focus you have been developing. Use the relevant approach in normal work. If the situation is already happening, use the simplest useful checks rather than trying to complete a preparation exercise.",
+      routes:{
+        judge:["What do I actually know?","Would feedback genuinely help?","Does this need saying now? If not, get more information, wait, let it go or use another route."],
+        give:["Make the smallest clear point that is useful.","Describe what happened and the effect it had. Explain why it matters where useful.","Allow the other person to add information or disagree. Do not force a discussion."],
+        receive:["Hear the whole point.","If something is unclear, ask what the person means or ask for an example.","Notice your first reaction without treating it as the verdict. You can decide what to do later."],
+        seek:["Choose someone who has relevant knowledge or experience.","Ask a specific question that is easy to answer.","If useful, ask in advance for them to notice one aspect of upcoming work; this is optional."]
+      },
+      return:"Put the guide down and use the approach in work. Return afterwards, whether you gave feedback, received or sought it, decided not to give it, used only part of the approach or recognised the moment only afterwards. You do not need a successful outcome before reflecting. If no suitable opportunity arises, wait for one; do not manufacture an experience."
     },
-    next: {
+    reflection:{
+      title:"What did the experience teach you?",
+      common:["What happened? What did you do, or decide not to do?","What did you learn? What new information appeared?","What will you keep or change next time?"],
+      give:["Did the point land? This means the other person understood what you were raising and why it mattered; it does not mean they agreed.","Did their response add information or change your understanding?","Looking back, was giving the feedback the right judgement?"],
+      receive:["What did the feedback help you understand?","What appeared to be direct observation and what was interpretation? Was anything vague or missing important context?","Did the person have a perspective that was useful for this issue? What, if anything, will you continue, adjust, test, investigate further or leave unchanged?"],
+      seek:["Did you choose someone who could offer a relevant perspective?","Was your question specific enough to produce useful information?","What did the answer help you understand, and what still needs checking?"],
+      judge:["Was deciding not to give feedback good judgement, or might you have been avoiding a useful conversation?","Is anything still unresolved? What would make it worth revisiting — stronger evidence, a repeated pattern, better timing or another route?"],
+      noUse:"If a situation arose but you did not use the approach, consider what got in the way and what could help you recognise or handle a similar moment next time. If no suitable situation has arisen, return to application when a genuine opportunity appears."
+    },
+    normalWork:{
+      title:"Build consistency in normal work",
+      guidance:["Keep your chosen situation or pattern in view, but stay open to other useful feedback moments.","You do not need equal amounts of giving and receiving. Practise the aspect you want to improve while learning from other useful exchanges too.","Sometimes the most skilful action is to seek a perspective, give feedback, understand feedback that arrives without warning, or decide not to use feedback.","Do not repeatedly ask the same person for feedback unless you have both agreed that they are supporting your development.","Repeat before you stretch. After one successful attempt, handling a similar situation more consistently may be the most useful next step. Harder is not automatically better.","As experience grows, use the approach in situations with more ambiguity, disagreement, sensitivity or consequence only when the issue remains suitable for ordinary colleague dialogue and the risk is reasonable."],
+      quickReview:["What happened?","What did I learn?","What will I keep or change next time?"],
+      reminder:"A check-in after roughly two weeks is a useful prompt, not a completion deadline. You may need longer if suitable feedback situations arise infrequently. At the check-in, decide whether you have enough experience to notice a pattern; if not, choose another check-in time and continue using the approach when it helps."
+    },
+    pattern:{
+      title:"Look across your experience",
+      prompts:["Across the situations that genuinely occurred, what is becoming more consistent or natural?","Where do you still miss an opportunity or fall back into your usual response?","Where have you adapted the approach to suit the situation — for example, using a brief clarification rather than a prepared conversation?","What helped you judge what was needed?","What conditions make this harder — disagreement, time pressure, status differences, uncertainty, relationship sensitivity or incomplete information?"],
+      transition:"As you build experience, some situations may still deserve deliberate preparation while others need only a brief comment, question or pause. The useful question becomes less “Did I follow the structure?” and more “What did this situation need from me?”"
+    },
+    change:{
+      title:"What has changed?",
+      behaviours:[
+        "Before I give feedback, I pause to separate what I know from what I am assuming and decide whether it is worth raising.",
+        "When I give feedback, I use a specific example, make the point clear and explain why it matters where useful.",
+        "When I receive feedback, I make sure I understand what the person means before deciding whether I agree or what to do.",
+        "When I need another perspective, I seek feedback from someone who can know and ask about a specific area.",
+        "After feedback, I think about what it means and decide whether to continue, adjust, test, investigate further or do nothing."
+      ],
+      scale:["Rarely","Sometimes","Usually","Consistently"],
+      instructions:"With what you understand now, consider how you handled feedback before starting and how you handle it now. Make both judgements from your current perspective. Leave a behaviour blank if you have too little relevant experience to judge it. These are reflective judgements, not objective measures of competence. Similar or lower ratings may reflect clearer understanding; use examples from your work to explain your judgement.",
+      evidence:["What, if anything, has changed in how you handle feedback? What remains difficult or inconsistent?","Which examples support your judgement? Consider where the approach helped and where you missed it, used only part of it or found that it did not resolve the problem.","What difference did that make to the work or people involved?"]
+    },
+    next:{
       title:"Decide what would help now",
       options:[
-        "Repeat — keep practising the same aspect until it becomes more consistent.",
-        "Broaden — use the capability in a wider range of ordinary feedback situations.",
-        "Stretch — handle a more demanding situation where direct colleague dialogue remains appropriate and safe.",
-        "Return — work deliberately on an earlier part of the approach.",
-        "Strengthen a related capability — for example listening, questioning, assertiveness or handling disagreement.",
-        "Maintain or stop for now — my current capability is sufficient for my present need. Continue using it normally and return if the need changes."
-      ]
+        {id:"repeat",title:"Repeat",detail:"Keep practising the same thing until it becomes more consistent."},
+        {id:"broaden",title:"Broaden",detail:"Use the capability in a wider range of ordinary feedback situations."},
+        {id:"stretch",title:"Stretch",detail:"Use it in a more demanding situation with greater ambiguity, disagreement, sensitivity or consequence, while the issue is still suitable for ordinary colleague dialogue."},
+        {id:"return",title:"Return to an earlier section",detail:"Work deliberately on one part of the capability that still needs attention."},
+        {id:"related",title:"Strengthen a related capability",detail:"For example listening, questioning, assertiveness or handling disagreement."},
+        {id:"maintain",title:"Maintain or stop for now",detail:"Your current capability is sufficient for your present need. Continue using it normally and return to deliberate development if the need changes."}
+      ],
+      review:"If you are continuing deliberate development, schedule a brief review for a few weeks from now, allowing time for further use. Add the aspect you want to strengthen and ask: What have I actually been doing? What is becoming more consistent, and what still needs attention? What will I continue or adjust next?"
     }
   },
-  jobAid: {
+  jobAid:{
     title:"Feedback Job Aid",
     giving:[
       {heading:"Step back",text:"What actually happened? What might I be assuming? Is this worth raising? Is this the right time and route?"},
-      {heading:"Make the point clear — SBI",text:"Situation: which moment or task? Behaviour: what did the person do? Impact: what difference did it make?"},
-      {heading:"Take it forward where appropriate",text:"Invite their perspective, request or suggest a change, or reinforce what worked. Listen and adapt as needed. A brief comment may be enough."}
+      {heading:"Make the point clear",text:"Describe what happened and the effect it had. Explain why it matters where useful. Be clear enough for the other person to understand the point."},
+      {heading:"Respond to what happens",text:"They may take it in, add information or disagree. Listen where there is something useful to understand. Do not force a discussion."}
     ],
     receiving:[
-      {heading:"Understand",text:"Hear what the person is actually saying before judging it."},
-      {heading:"Clarify",text:"Ask for examples, meaning or expectations where something is unclear."},
-      {heading:"Evaluate",text:"Consider observations, interpretations, other evidence and relevant expectations."},
-      {heading:"Respond appropriately",text:"Decide what to continue, adjust, clarify, investigate or agree to do next."}
+      {heading:"Listen and clarify",text:"Hear the whole point. If something is unclear, ask what the person means or ask for an example. You do not need to agree immediately."},
+      {heading:"Think about the information",text:"What appears to be observation and what is interpretation? Does this person have a useful perspective? Does other evidence support or challenge it? Do you need time before deciding?"},
+      {heading:"Decide",text:"Continue something? Adjust something? Test a change? Find out more? Take no action?"}
     ],
-    seeking:"What specific area do I want to understand, and who has actually seen, used or experienced it? Ask a focused question that is easy to answer."
+    seeking:"What specific area do you want to understand, and who has actually seen, used or experienced it? Ask a focused question that is easy to answer.",
+    after:["What happened?","What did I learn?","What will I keep or change next time?"],
+    boundary:"This guide is about ordinary workplace feedback between colleagues. Formal performance, conduct, safety, harassment, discrimination, grievance or other serious matters may require a manager, HR, safety or another organisational process rather than direct peer feedback. Do not take unnecessary interpersonal or career risk."
   }
 };
