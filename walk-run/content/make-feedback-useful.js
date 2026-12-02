@@ -30,6 +30,7 @@ window.FeedbackJourney = {
         task:"Rehearse a short point that would help the other person understand what happened and why it matters. It does not need to be a formal conversation or a complete script.",
         prompts:["What happened? Identify the specific moment, task or piece of work.","What did the person do, or what was missing? Describe what you could actually observe.","What effect did it have on you, the work or others? Own this as an observed or experienced effect; do not claim to know intent.","Why does it matter, if that is not already clear? What would be useful next?","What might the other person know that you do not? How could you leave room for their perspective?"],
         example:"When the handover did not show what was still open, I rechecked work that was already done and missed the outstanding action until later. Next time, can you flag what is complete and what still needs attention?",
+        reinforcingExample:"Flagging the open action at the start meant I knew exactly where to pick up. That tells the colleague what was worth repeating, rather than offering only a general “thanks”.",
         test:["Could the other person understand what happened?","Could they understand the effect and why it matters?","Could they explain the point back in their own words? Agreement is not the test.","Have I kept observation separate from assumptions about intent?","Is the point proportionate, and does it leave room for the other person's information?"]
       },
       receive: {
@@ -76,7 +77,7 @@ window.FeedbackJourney = {
       title:"Build consistency in normal work",
       guidance:["Keep your chosen situation or pattern in view, but stay open to other useful feedback moments.","You do not need equal amounts of giving and receiving. Practise the aspect you want to improve while learning from other useful exchanges too.","Sometimes the most skilful action is to seek a perspective, give feedback, understand feedback that arrives without warning, or decide not to use feedback.","Do not repeatedly ask the same person for feedback unless you have both agreed that they are supporting your development.","Repeat before you stretch. After one successful attempt, handling a similar situation more consistently may be the most useful next step. Harder is not automatically better.","As experience grows, use the approach in situations with more ambiguity, disagreement, sensitivity or consequence only when the issue remains suitable for ordinary colleague dialogue and the risk is reasonable."],
       quickReview:["What happened?","What did I learn?","What will I keep or change next time?"],
-      reminder:"A check-in after roughly two weeks is a useful prompt, not a completion deadline. You may need longer if suitable feedback situations arise infrequently. At the check-in, decide whether you have enough experience to notice a pattern; if not, choose another check-in time and continue using the approach when it helps."
+      reminder:"A check-in after roughly two weeks is a useful prompt, not a completion deadline. A reminder creates a cue, not protected time. You may need longer if suitable feedback situations arise infrequently. At the check-in, decide whether you have enough experience to notice a pattern; if not, choose another check-in time and continue using the approach when it helps."
     },
     pattern:{
       title:"Look across your experience",
@@ -94,6 +95,7 @@ window.FeedbackJourney = {
       ],
       scale:["Rarely","Sometimes","Usually","Consistently"],
       instructions:"With what you understand now, consider how you handled feedback before starting and how you handle it now. Make both judgements from your current perspective. Leave a behaviour blank if you have too little relevant experience to judge it. These are reflective judgements, not objective measures of competence. Similar or lower ratings may reflect clearer understanding; use examples from your work to explain your judgement.",
+      evidenceExamples:["You understood something better or avoided an assumption.","You made a point more clearly or sought a more useful perspective.","You delayed an unhelpful defensive response, reinforced something that worked, or appropriately decided not to give feedback."],
       evidence:["What, if anything, has changed in how you handle feedback? What remains difficult or inconsistent?","Which examples support your judgement? Consider where the approach helped and where you missed it, used only part of it or found that it did not resolve the problem.","What difference did that make to the work or people involved?"]
     },
     next:{
@@ -123,6 +125,6 @@ window.FeedbackJourney = {
     ],
     seeking:"What specific area do you want to understand, and who has actually seen, used or experienced it? Ask a focused question that is easy to answer.",
     after:["What happened?","What did I learn?","What will I keep or change next time?"],
-    boundary:"This guide is about ordinary workplace feedback between colleagues. Formal performance, conduct, safety, harassment, discrimination, grievance or other serious matters may require a manager, HR, safety or another organisational process rather than direct peer feedback. Do not take unnecessary interpersonal or career risk."
+    boundary:"This guide is about ordinary workplace feedback between colleagues. Formal performance, conduct, safety, harassment, discrimination, grievance or other serious matters may require a manager, HR, safety or another organisational process rather than direct peer feedback. You can describe an effect you experienced and make a reasonable request, but feedback does not make you responsible for fixing a wider problem outside your authority. Do not take unnecessary interpersonal or career risk."
   }
 };
