@@ -1,7 +1,7 @@
 window.FeedbackJourney = {
   title: "Make Feedback Useful",
-  subtitle: "Walk and Run · from protected practice to confident use in work",
-  version: "0.2.0",
+  subtitle: "Walk and Run · developing effective application and workplace contribution",
+  version: "0.3.0",
   source: "Make-Feedback-Useful-Version-5.3.docx and the approved Make Feedback Useful Knowledge Asset",
   intro: "The aim is not more feedback. It is better judgement about when feedback is useful, clearer information when it is exchanged, and better decisions about what follows.",
   walk: {
