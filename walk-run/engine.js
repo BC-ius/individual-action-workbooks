@@ -42,6 +42,9 @@ else if(stage==='run-start')html=shell('Run · normal work',C.run.title,C.run.pu
 else if(stage==='run-guidance')html=shell('Run · develop your judgement','Build consistency and adapt',C.run.cycleTask,
 '<div class="guidance-list">'+C.run.guidance.map(g=>'<article><h3>'+esc(g.title)+'</h3><p>'+esc(g.text)+'</p></article>').join('')+'</div>'+details('Feedback Job Aid','<p>Open the <button class="text-button" data-stage="job-aid">Feedback Job Aid</button> for a short point-of-work reminder.</p>')+field('run-cue','Optional note — what genuine situations might help you broaden your experience?'),
 'run-start','run-review','Review your experience');
+else if(stage==='run-apply')html=shell('Run · real-work application',C.run.application.title,C.run.application.task,
+'<ol class="question-list">'+C.run.application.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol><div class="callout"><strong>Return when you have a useful pattern to review.</strong><p>'+esc(C.run.application.return)+'</p></div>'+field('run-application-cue','Optional note — when might you review your experience?'),
+'run-guidance','run-review','I have experience to review');
 else if(stage==='run-review')html=shell('Run · review across experience','What is becoming more consistent?',C.run.evaluation.task,
 '<div class="callout"><p>'+esc(C.run.evaluation.caution)+'</p></div>'+reflection('run-review-note',C.run.reviewQuestions)+field('run-evidence-note','Optional note — one or two examples that support your judgement'),
 'run-guidance','run-evaluation','Continue');
