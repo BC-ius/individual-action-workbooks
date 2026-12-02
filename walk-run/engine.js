@@ -2,14 +2,14 @@
 const C=window.FeedbackJourney;
 if(!C){document.getElementById('app').innerHTML='<p>The journey content could not be loaded. Please refresh.</p>';return;}
 const KEY='iaw.walk-run.make-feedback-useful.v1';
-const blank=()=>({version:1,stage:'walk-start',focus:'notice',notes:{},reflections:{},attempts:[],runFocus:'repeat',nextChoice:'',jobAidReturn:'walk-prepare',updated:null});
+const blank=()=>({version:1,stage:'walk-start',focus:'notice',notes:{},reflections:{},attempts:[],runFocus:'repeat',nextChoice:'',jobAidReturn:'walk-prepare',crawl:null,updated:null});
 let state=blank(),saveTimer=null;
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeParse=s=>{try{return JSON.parse(s)}catch(e){return null}};
 function persist(){state.updated=new Date().toISOString();try{localStorage.setItem(KEY,JSON.stringify(state));$('#save-status').textContent='Saved on this device';}catch(e){$('#save-status').textContent='Could not save — export a backup';}}
 function scheduleSave(){ $('#save-status').textContent='Saving…';clearTimeout(saveTimer);saveTimer=setTimeout(persist,250);}
-function restore(){const s=safeParse(localStorage.getItem(KEY)||'');if(s&&s.version===1){state={...blank(),...s,notes:{...(s.notes||{})},reflections:{...(s.reflections||{})},attempts:Array.isArray(s.attempts)?s.attempts:[]};}}
+function restore(){const s=safeParse(localStorage.getItem(KEY)||'');if(s&&s.version===1){state={...blank(),...s,notes:{...(s.notes||{})},reflections:{...(s.reflections||{})},attempts:Array.isArray(s.attempts)?s.attempts:[]};}if(!state.crawl){const prior=safeParse(localStorage.getItem('iaw.make-feedback-useful.prototype.v1')||'');const notes=safeParse(localStorage.getItem('iaw.make-feedback-useful.textfirst-notes.v0.9')||'');const f=prior?.fields||{};state.crawl={focus:notes?.['personal-focus']||f.focus||'',value:notes?.['personal-value']||'',workplace:notes?.['workplace-observation']||'',importedAt:new Date().toISOString()};if(state.crawl.focus||state.crawl.value||state.crawl.workplace)persist();}}
 function setStage(stage){state.stage=stage;persist();render();window.scrollTo({top:0,behavior:'smooth'});}
 function nav(stage,label,secondary=false){return '<button class="'+(secondary?'secondary':'primary')+'" data-stage="'+esc(stage)+'">'+esc(label)+'</button>';}
 function buttons(back,next,nextLabel='Continue'){return '<div class="actions">'+(back?nav(back,'Back',true):'')+(next?nav(next,nextLabel):'')+'</div>';}
@@ -21,7 +21,7 @@ function cards(items){return '<div class="cards">'+items.map(x=>'<article class=
 function render(){
 const stage=state.stage;let html='';
 if(stage==='walk-start')html=shell('Walk · build your ability','Start using feedback in your own work',C.walk.purpose,
-'<div class="callout"><strong>Carry forward your reason for developing</strong><p>'+esc(C.reasonPrompt)+'</p><p>'+esc(C.intro)+'</p></div><p>'+esc(C.walk.transition)+'</p>'+details('What if I cannot practise straight away?','<p>Think through a real situation, observe how feedback is handled around you or prepare for an opportunity that is likely to arise. Do not invent a conversation or create unnecessary risk. If no suitable opportunity appears, wait for one.</p>'),null,'walk-focus','Choose a starting focus');
+'<div class="callout"><strong>Carry forward your reason for developing</strong><p>'+esc(C.reasonPrompt)+'</p>'+(state.crawl&&(state.crawl.focus||state.crawl.value||state.crawl.workplace)?'<p><strong>Your earlier focus:</strong> '+esc(state.crawl.focus||'Not recorded')+'</p><p><strong>Why it matters:</strong> '+esc(state.crawl.value||'Not recorded')+'</p><p><strong>Situation you identified:</strong> '+esc(state.crawl.workplace||'Not recorded')+'</p>':'<p>Your earlier notes are not available in this browser. You can revisit the earlier part of the guide if you want to check your original focus.</p><p><a href="../index.html#s3">Return to the earlier part of the guide</a></p>')+'<p>'+esc(C.intro)+'</p></div><p>'+esc(C.walk.transition)+'</p>'+details('What if I cannot practise straight away?','<p>Think through a real situation, observe how feedback is handled around you or prepare for an opportunity that is likely to arise. Do not invent a conversation or create unnecessary risk. If no suitable opportunity appears, wait for one.</p>'),null,'walk-focus','Choose a starting focus');
 else if(stage==='walk-focus')html=shell('Walk · choose your focus',C.walk.focus.title,C.walk.focus.task,
 '<div class="option-list">'+C.walk.focus.options.map(o=>'<label class="option"><input type="radio" name="focus" value="'+esc(o.id)+'" '+(state.focus===o.id?'checked':'')+'><span><strong>'+esc(o.title)+'</strong><small>'+esc(o.detail)+'</small></span></label>').join('')+'</div>'+field('walk-focus-note','Optional note — why this focus matters to you'), 'walk-start','walk-opportunity','Continue');
 else if(stage==='walk-opportunity')html=shell('Walk · find an opportunity',C.walk.opportunity.title,C.walk.opportunity.task,
