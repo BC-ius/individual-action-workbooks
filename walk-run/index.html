@@ -11,37 +11,45 @@
 <body>
 <div class="app-shell">
   <header class="topbar">
-    <div><div class="eyebrow">Individual Action Workbooks · Digital prototype</div><h1>Make Feedback Useful</h1><p class="muted">Walk and Run · from first use to confident judgement</p></div>
+    <div>
+      <div class="eyebrow">Individual Action Workbooks</div>
+      <h1>Make Feedback Useful</h1>
+      <p class="muted">Walk and Run · from protected practice to confident use in work</p>
+    </div>
     <div class="save-state" id="save-status" role="status" aria-live="polite">Your work is saved on this device</div>
   </header>
   <div class="layout">
     <aside class="sidebar" aria-label="Your development journey">
       <div class="journey-brand">Your journey</div>
       <nav class="journey-nav">
-        <button data-stage="walk-start">Walk <small>Build your ability to use feedback</small></button>
-        <button data-stage="walk-focus">Choose your focus</button>
-        <button data-stage="walk-opportunity">Find an opportunity</button>
-        <button data-stage="walk-prepare">Prepare</button>
-        <button data-stage="walk-apply">Apply in real work</button>
-        <button data-stage="walk-reflect">Reflect and learn</button>
+        <div class="nav-group">Walk · protected practice</div>
+        <button data-stage="walk-start">Start Walk</button>
+        <button data-stage="walk-focus">Choose a practice focus</button>
+        <button data-stage="walk-situation">Choose a situation</button>
+        <button data-stage="walk-practice">Practise the approach</button>
+        <button data-stage="walk-review">Review the rehearsal</button>
         <div class="nav-divider"></div>
-        <button data-stage="run-start">Run <small>Use feedback in normal work</small></button>
-        <button data-stage="run-guidance">Develop your judgement</button>
-        <button data-stage="run-apply">Apply in normal work</button>
-        <button data-stage="run-review">Review your experience</button>
-        <button data-stage="run-evaluation">Recognise development</button>
-        <button data-stage="run-next">Decide what comes next</button>
+        <div class="nav-group">Run · real work</div>
+        <button data-stage="run-start">Start Run</button>
+        <button data-stage="run-apply">Apply in real work</button>
+        <button data-stage="run-reflect">Reflect after use</button>
+        <button data-stage="run-normal">Practise in normal work</button>
+        <button data-stage="run-pattern">Look across experience</button>
+        <button data-stage="run-change">Recognise development</button>
+        <button data-stage="run-next">Choose next steps</button>
         <div class="nav-divider"></div>
         <button data-stage="job-aid">Feedback Job Aid</button>
+        <button data-stage="summary">My development summary</button>
         <button data-stage="data">Save and manage my work</button>
       </nav>
-      <p class="sidebar-note">Move between sections whenever you need. You can leave the guide, use feedback in your work and return later.</p>
+      <p class="sidebar-note">Move between sections whenever you need. Walk is not a gate: you can go directly to Run and return to practice later.</p>
+      <p class="sidebar-note"><a href="../index.html#s10">Return to the earlier digital guide</a></p>
     </aside>
     <main id="main" class="content" tabindex="-1">
       <noscript>This guide needs JavaScript enabled in your browser. Your work is stored locally on this device.</noscript>
     </main>
   </div>
-  <footer class="footer"><span>Self-directed development · Your notes stay in this browser</span><span>Walk and Run · Make Feedback Useful</span></footer>
+  <footer class="footer"><span>Self-directed development · Your notes stay in this browser</span><span>Make Feedback Useful · Walk and Run</span></footer>
 </div>
 <script src="./content/make-feedback-useful.js"></script>
 <script src="./engine.js"></script>
