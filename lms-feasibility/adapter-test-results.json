@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-07",
+  "baseline": "96d644025f377e8975458376f3d3a75524e91ad3",
+  "tests": [
+    {
+      "test": "Launch initializes once and records incomplete",
+      "pass": true
+    },
+    {
+      "test": "Stage navigation sends bookmark and commits",
+      "pass": true
+    },
+    {
+      "test": "Invalid and reference destinations rejected",
+      "pass": true
+    },
+    {
+      "test": "Completion cannot be recorded from practice",
+      "pass": true
+    },
+    {
+      "test": "Exit suspends and finishes once",
+      "pass": true
+    },
+    {
+      "test": "LMS resume overrides local position",
+      "pass": true
+    },
+    {
+      "test": "Same learner retrieves local private notes",
+      "pass": true
+    },
+    {
+      "test": "Different learner cannot retrieve A notes",
+      "pass": true
+    },
+    {
+      "test": "Separate keys preserve A notes",
+      "pass": true
+    },
+    {
+      "test": "Explicit completion records completed only",
+      "pass": true
+    },
+    {
+      "test": "Completed status preserved on relaunch",
+      "pass": true
+    },
+    {
+      "test": "No API uses temporary notes without LMS reporting",
+      "pass": true
+    },
+    {
+      "test": "Blocked storage falls back to temporary notes",
+      "pass": true
+    },
+    {
+      "test": "Review mode neither writes progress nor persists notes",
+      "pass": true
+    },
+    {
+      "test": "Opener API discovery works",
+      "pass": true
+    },
+    {
+      "test": "Failed initialization does not send progress",
+      "pass": true
+    },
+    {
+      "test": "Commit failure does not confirm completion",
+      "pass": true
+    },
+    {
+      "test": "Rejected LMS write not reported as saved",
+      "pass": true
+    },
+    {
+      "test": "Missing learner identity disables persistent storage",
+      "pass": true
+    },
+    {
+      "test": "Only permitted administrative fields sent to LMS",
+      "pass": true
+    },
+    {
+      "test": "No private sentinel sent to LMS",
+      "pass": true
+    }
+  ]
+}
