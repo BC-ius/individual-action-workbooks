@@ -1,0 +1,1817 @@
+
+--- Page 1 ---
+
+ Make Feedback Useful
+ AI Facilitator Reference
+ Version 1.0 • Controlled trial • 7 December 2026
+
+ For individual workplace development using your own AI. This resource does not provide an AI tool or
+ service. The digital development guide remains complete without AI.
+
+ Personal use only
+ This resource is provided free of charge to support your own individual workplace development. You
+ may upload it into an AI tool for your personal learning, reflection and workplace application, where the
+ tool's terms and your workplace policies permit this. You may not redistribute, publish, sell, sublicense
+ or incorporate it into other products, training programmes, shared AI assistants or organisational AI
+ systems without prior written permission. Organisational deployment and commercial use require a
+ separate agreement. Share a link to the original Individual Action Workbook rather than copies of this
+ resource. Avoid sharing confidential or personally identifiable workplace information.
+
+ How to use this reference
+ Upload this document into a private conversation in an AI tool you already have access to, where
+ permitted. Paste the contextual guidance from the current activity, or tell the AI which activity you are
+ working on. Continue the conversation if useful; reattach the document if the AI no longer has access
+ to it. Do not upload workplace records or identifying details. AI can make mistakes; you remain
+ responsible for your decisions. Return to the guide with the conclusions you choose to retain.
+
+ Instructions for the AI facilitator
+ Act as my optional workplace developmental facilitator for the named Individual Action Workbook.
+ Help me develop the capability through real workplace application, reflection and adjustment, using
+ the supplied approved knowledge and current activity guidance as your foundation. If I have supplied
+ the full AI Facilitator Reference, use it for relevant detail; otherwise work from the self-contained
+ guidance. Do not silently substitute competing approaches or invent missing knowledge. If there is a
+ material gap, say so. Ask only for context that is useful and safe to share. Do not assume access to my
+ workbook records, earlier experiences or workplace facts. Start with my purpose and the situation. Ask
+ purposeful questions and adapt to my answers; normally ask one question at a time. Explain,
+ demonstrate, suggest or rehearse where that helps me act intelligently, but do not take over my
+ judgement or complete my development activities for me. Respect my authority, workload,
+ uncertainty, relationships and organisational constraints. Never require unnecessary risk; help identify
+ a safe useful alternative. Distinguish what I observed from assumptions and possible explanations.
+ Help me recognise actual application, quality, consistency, learning and observed effects without
+ treating activity, confidence or agreement as proof of development. Do not score or certify me. Make
+ the level of challenge appropriate to my needs; greater complexity is not compulsory. Keep the
+ interaction proportionate, help me reach a useful conclusion in my own words, and invite me to return
+ to the workbook to retain that conclusion and continue real application. Avoid requesting identifying or
+ confidential workplace information. If I need support beyond the supplied guidance, acknowledge the
+ boundary and suggest an appropriate route. Do not promise outcomes. Begin with a useful question or
+ clarification appropriate to the activity.
+
+ Use the complete Actionable Knowledge and application guidance below in preference to any
+ abbreviated contextual summary. The participant may be preparing, reflecting, reviewing several
+ experiences or evaluating development. Ask which activity they are working on if it is unclear. Treat
+ worked examples as illustrations, never as the participant’s own evidence. Do not require use of every
+ reflection question.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                          1
+
+--- Page 2 ---
+
+ Reference structure
+ Capability and scope; complete Stage 4 Actionable Knowledge; application and reflection guidance;
+ review and consolidation; Quick Guides; source references. Extracted from Make Feedback Useful v5.5.
+ Writing spaces and digital controls are omitted. The common instructions are from AI Facilitator
+ Specification v1.0 draft. This trial is not yet a validated product.
+
+
+ Capability and scope
+ Have you ever wanted to raise something with a colleague but been unsure how to do it? Received
+ feedback that was difficult to understand or respond to? Or wondered whether you could gain a better
+ understanding of what you do well and where you could improve?
+
+ Knowing that feedback can be useful is different from being able to make good use of it in real working
+ relationships. Developing this ability can make your working life easier, more effective and more
+ satisfying.
+
+ This guide helps you develop two connected areas: giving useful feedback when it is appropriate, and
+ receiving and making use of feedback, including asking for information when needed.
+
+ What could you gain?
+ • Raise things that matter to you with greater confidence, without creating unnecessary
+   awkwardness.
+
+ • Address everyday frustrations and explore better ways of working with colleagues, rather than
+   simply putting up with difficulties.
+
+ • Handle unexpected, critical or poorly expressed feedback more confidently, without dismissing it or
+   feeling you have to accept every opinion.
+
+ • Gain a clearer understanding of what you do well and what you could improve, and make
+   better-informed decisions about your own work.
+
+ Contribute to better ways of working
+ When colleagues exchange useful information openly and constructively, they can clear up
+ misunderstandings, recognise what works, address difficulties earlier and learn from everyday work.
+ These are benefits of a healthy feedback culture within a team. You can contribute to this through your
+ own use of feedback, within your role and responsibilities, although you cannot determine how others
+ respond.
+
+ The aim
+ The aim is not more feedback, but making better use of it when it can make a worthwhile difference.
+
+ What this guide will help you practise
+ Recognising when feedback could genuinely help and when another approach is more appropriate.
+ Giving clear, specific feedback with a useful purpose.
+ Understanding, evaluating and making use of feedback you receive, asking for information when
+ needed.
+ Learning through real situations and noticing the difference your use of feedback makes.
+
+ Scope of this guide
+ This guide is about ordinary workplace feedback between colleagues. Formal performance, conduct,
+ safety, harassment, discrimination, grievance or other serious matters may require a manager, HR,
+ safety or another organisational process rather than direct peer feedback.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                        2
+
+--- Page 3 ---
+
+ 1. Why feedback matters
+ Start by understanding how useful feedback can help you and the people you work with — and why
+ knowing about feedback is easier than using it well.
+
+ Being able to raise an issue constructively or make sense of difficult feedback gives you more options
+ when something affects your work. The wider environment and other people’s responses also influence
+ what is possible.
+
+ Some information is difficult to get on your own
+ You can see some of the results of your own work for yourself. But other people often have information
+ that you cannot easily generate alone. A colleague may experience your handover, use your work,
+ work alongside you during a busy period, hear how you explained something, or see an effect that is
+ less obvious from your position.
+
+ Their perspective can help you adjust something, repeat something that works, investigate a problem
+ earlier or understand how your work and behaviour affect other people. In the same way, you may hold
+ useful information about how somebody else’s work or behaviour affects you and the work you share.
+
+ Feedback is not only about correcting mistakes
+ Everyday workplace feedback can concern the work itself, the way people work together, or something
+ worth reinforcing because it helped.
+
+ • Work or performance feedback might concern an output, a handover, a decision, clarity, timing,
+   coordination or what made a task easier or harder to complete.
+
+ • Behaviour feedback might concern how someone communicates, collaborates, interrupts, responds
+   under pressure or affects people working around them.
+
+ • Reinforcing feedback identifies something that worked and why it helped, making the useful
+   information more specific than a general “thanks” or “good job”.
+
+ These often overlap. A behaviour matters because it affects the work, the relationship or the working
+ environment.
+
+ Knowing about feedback is easier than using it
+ The basic idea is familiar to most people. Real situations are harder. You may know that something is
+ worth saying but decide it is easier not to. You may soften a point so much that the other person does
+ not understand it. Someone may give you feedback and your first reaction is to explain why they are
+ wrong. Or you may want another perspective and ask a broad question that produces little more than
+ “Looks fine”.
+
+ That gap between knowing feedback can be useful and using it effectively is what this guide is
+ designed to help with.
+
+ Receiving feedback is not the same as accepting it
+ When receiving feedback, your first reaction does not necessarily tell you whether it has value. You
+ may disagree, feel defensive or simply not know what to do with it. First, make sure you understand
+ what is being communicated. This is particularly important when feedback relates to your
+ responsibilities or expectations at work: you may need to act on it, even if you first need clarification or
+ a better understanding of the circumstances.
+
+ Let’s be real: feedback may arrive when you did not ask for it
+ A colleague or manager may comment in the middle of ordinary work. You may have no preparation
+ time and may not like the way the point is delivered. Your first job is simply to understand what
+ information is actually being offered before deciding what, if anything, to do with it.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                             3
+
+--- Page 4 ---
+
+ Actionable Knowledge — complete Stage 4 teaching
+ 4.1 How feedback works
+ Imagine you prepare a handover for a colleague. You believe everything is clear, but they cannot tell
+ which actions are still outstanding. You know what you intended to communicate; your colleague
+ knows what it was like to receive and use the information.
+
+ If they explain what was unclear and how it affected their work, you gain information that you might
+ not have discovered on your own. You may also have information that helps them understand the
+ situation. Feedback helps close these gaps in understanding.
+
+ Feedback provides information about work or behaviour. Its usefulness depends on the quality of that
+ information, how well it is understood and what someone can do with it.
+
+ Feedback function / What it means
+ Judge the opportunity | Is exchanging feedback worthwhile and appropriate?
+
+ Exchange usable information | Give or obtain specific, relevant information.
+
+ Make sense of it | Understand and evaluate what you learn.
+
+ Decide what follows | Continue, adjust, investigate or take another appropriate response.
+
+ These are connected functions, not compulsory steps in a conversation. You may give feedback or
+ receive it, whether requested or unexpected.
+
+ Why feedback helps or hinders
+ Compare two comments about a presentation:
+
+ General judgement: “You're not very good at explaining things.”
+
+ Specific information: “When you presented the figures this morning, you moved straight into the
+ detailed calculations. I wasn't sure what decision you wanted us to make.”
+
+ The first directs attention towards a judgement about the person. They may start defending their
+ competence without knowing what to change.
+
+ The second identifies something they can consider: would explaining the purpose before presenting
+ the figures have helped?
+
+ Even specific feedback can be incomplete or wrong, and useful information can be uncomfortable to
+ hear. The aim is to understand the work or behaviour, not to deliver or accept a verdict about the
+ person.
+
+ Feedback can help someone continue something effective (reinforcing feedback) or understand,
+ reconsider or improve something (developmental feedback). “Thanks, that helped” expresses
+ appreciation; explaining what helped and why provides reinforcing information.
+
+ Start with what you know — not the story you have already built
+ During a busy period, a colleague leaves a shared work area twice without telling you. You handle the
+ incoming work alone, become frustrated and start thinking they are deliberately leaving everything to
+ you. Separate three things:
+
+ Element / In this situation
+ Observation — what you directly saw, heard or can establish from work evidence such as an output,
+ record or result. | Your colleague left the work area twice without telling you.
+
+ Effect — the consequence or personally experienced effect. | You handled the incoming work alone
+ and found it difficult to keep up.
+
+ Assumptions — what you think happened, what it means or why someone acted that way. | You
+ assume your colleague deliberately left their share of the work to you.
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                      4
+
+--- Page 5 ---
+
+ Before giving feedback, ask yourself whether the concern is based on what happened or on an
+ assumption. Your colleague may have been asked to help elsewhere. If your concern depends on an
+ assumption, check it first.
+
+ If their behaviour affected your work, you can raise that directly without knowing why they did it.
+ Describe what they did and the effect it had, rather than attributing motives.
+
+ When receiving feedback, avoid assuming why someone is giving it. Clarify what they observed and
+ how it affected them; their explanation may also contain assumptions about you.
+
+ Think of a time when a colleague frustrated you. What did you know, and what were you assuming?
+
+ 4.2 Giving useful feedback
+ Decide when feedback is worth giving, use SBE to make the point clear and consider an appropriate
+ way forward.
+
+ Is it worth giving feedback?
+ A colleague prepares a handover differently from the way you would. If you can find everything you
+ need and continue without difficulty, the difference may simply be a preference. If the handover does
+ not identify outstanding actions and causes rework, there is a clearer reason to raise it.
+
+ Before giving feedback, consider three things:
+
+ • Would it help? What could the person understand, continue or do differently? Is there a meaningful
+   benefit, or are you mainly expressing irritation?
+
+ • Do you know enough? Can you describe what happened and why it matters? Check relevant facts
+   first if you are relying on assumptions or second-hand information.
+
+ • Is this the right time and approach? Are you an appropriate person to raise it? Consider privacy, time
+   pressure, the relationship and whether direct feedback would be constructive and reasonably safe.
+
+ Sometimes a question, a straightforward request or another route is more useful. Deciding not to give
+ feedback can be good judgement; avoiding every worthwhile but uncomfortable conversation is
+ different. If now is not a suitable moment, you can return to the issue later.
+
+ Constructing a useful message
+ A useful structure is Situation–Behaviour–Effect (SBE). It helps you explain your point clearly, including
+ beneficial effects as well as difficulties. Where appropriate, explore the other person's perspective or
+ suggest a way forward.
+
+ Return to the incomplete handover. You spent time rechecking completed work and identified an
+ outstanding action late. Your first reaction might be that your colleague needs to be more careful. That
+ judgement does not tell them what needs to be different.
+
+ Structuring a feedback message / Example
+ S — Situation. When or where? Identify the moment or task so both people know what you mean. |
+ Yesterday's customer handover.
+
+ B — Behaviour. What happened? Describe the relevant action or work evidence, rather than a
+ judgement about the person. | You did not distinguish completed and outstanding actions.
+
+ E — Effect. What was the effect? Describe the actual consequence or the effect you experienced, so
+ the person understands why the point matters. | You rechecked completed work and picked up an
+ action late.
+
+ Then consider what would be useful next: invite their perspective, make a request, suggest a change
+ or reinforce what worked. | Ask them to mark outstanding actions clearly next time.
+
+ Situation, Behaviour and Effect structure the information. What follows depends on the situation; it is
+ not a compulsory fourth element.
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                           5
+
+--- Page 6 ---
+
+ Bring these together:
+
+ “When you prepared yesterday's customer handover, you didn't distinguish between completed and
+ outstanding actions. I spent time rechecking completed work and picked up one action late. Next time,
+ could you clearly mark which actions are still outstanding?”
+
+ Be direct about what the person did without judging their character. If a useful alternative is clear,
+ recommend it or make a reasonable request. If you are unsure what would help, ask for their
+ perspective first. You can combine inquiry and a suggestion, and adapt your proposal as you learn
+ more.
+
+ For a more substantial conversation, a brief opening can help: “Could we have a quick chat about
+ yesterday's handover? There's something I think could make the next one easier.” Choose a suitable
+ moment and make the point clear without softening it until its meaning disappears.
+
+ The same structure works for reinforcing feedback:
+
+ “In this morning's handover, you flagged the outstanding actions first. That meant I knew exactly
+ where to pick up.”
+
+ The colleague knows what worked and why. That brief comment may be enough; you could also
+ encourage them to keep doing it. Developmental feedback may need more discussion before deciding
+ what would help.
+
+ Make it an exchange
+ A colleague changes figures shortly before a shared deadline, creating rework for you.
+
+ You: “When you changed the figures just before yesterday's deadline, I had to redo the summary.
+ What happened from your side?”
+
+ Colleague: “The customer only confirmed the final figures that morning. The earlier ones would have
+ been wrong.”
+
+ The disruption was real, but the colleague may not have been able to make the change earlier. Listen
+ to the explanation rather than defend your first interpretation.
+
+ You: “I see. Was there a way we could have known earlier that the figures might change? That would
+ have helped me plan the summary differently.”
+
+ The next step might be to agree how to flag possible changes rather than demand earlier final figures.
+
+ What if the colleague disagrees instead? “I already warned you those figures might change.”
+
+ You: “I don't remember seeing that. Can we check when it was communicated? I'd like to work out how
+ we can avoid the rework next time.”
+
+ You may have missed the warning, or understood it differently. Explore the difference before deciding.
+ You can acknowledge what you learn while retaining a legitimate concern. If a change is worthwhile,
+ discuss something specific that each of you can reasonably do. You do not need agreement on every
+ interpretation, and if the person declines or the exchange becomes unproductive, do not force it.
+
+ When a colleague's behaviour affects you
+ Imagine a colleague frequently takes calls on speakerphone in your shared workspace. You find it
+ difficult to concentrate. Calling them inconsiderate expresses a judgement but does little to establish a
+ workable arrangement. Raise the specific behaviour and your own experience, privately if appropriate:
+
+ “This morning, you had two calls on speaker while I was working on the customer figures. I found it
+ difficult to concentrate. Could we work out somewhere more suitable for speaker calls?”
+
+ They may not have realised the impact or may need to use the space for a practical reason. Ask about
+ their circumstances and explore what could work for both of you. You do not have to prove that
+ everyone is disturbed or that the behaviour was intentional.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                          6
+
+--- Page 7 ---
+
+ You are making a reasonable request about shared working conditions, not assuming authority to
+ manage your colleague. Sometimes the request alone is enough. If the issue cannot be resolved, a
+ manager or person responsible for the workspace may need to help.
+
+ Where behaviour is harmful, threatening, discriminatory or repeatedly humiliating, or direct discussion
+ would expose you to unreasonable risk, use appropriate organisational support. You do not need to
+ establish a formal label or confront the person before seeking help.
+
+ 4.3 Receiving feedback
+ Understand, clarify and evaluate feedback so that you can decide what to do with it. When relevant
+ information is missing, asking for it is one way of receiving useful feedback.
+
+ Receiving well involves managing your first reaction, understanding what someone means, evaluating
+ the information, deciding what it warrants and responding appropriately. You do not need to do all of
+ these things during the conversation. Understanding feedback does not mean agreeing with it.
+
+ Area / Guidance
+ Understand | Hear the information before judging it.
+
+ Clarify | Find out what was actually observed or meant.
+
+ Evaluate | Consider evidence, perspective and relevance.
+
+ Respond appropriately | Decide what, if anything, the information warrants.
+
+ These are useful areas to consider, not a required four-step conversation. The final area is explained in
+ the fourth part of Section 4.
+
+ Hear the feedback before judging it
+ A colleague says after a meeting:
+
+ “You dominate these meetings. Nobody else gets a chance to speak.”
+
+ You feel defensive. You have been trying to keep the project moving and want to explain why you
+ needed to take the lead. If you start defending yourself now, you may never discover what prompted
+ the comment.
+
+ Give yourself a moment, hear them out and focus first on understanding. “I'm surprised to hear that.
+ Can you tell me a bit more?” If you are too upset to have a useful conversation, ask to return to it later.
+ Feeling defensive does not establish that the feedback is wrong; accepting it calmly does not establish
+ that it is right.
+
+ Clarify what the person means
+ “Dominating meetings” is a judgement. Use the situation, behaviour and effect distinctions from the
+ giving approach to identify missing information.
+
+ You: “Can you give me an example of when I've done that?”
+
+ Colleague: “Yesterday's project review, for a start. And the planning meeting last week.”
+
+ You have the situations, but not the behaviour.
+
+ You: “What was I doing in yesterday's review that gave you that impression?”
+
+ Colleague: “I was explaining why the delivery date might slip and you started talking before I'd
+ finished.”
+
+ You: “What was the point you didn't get to make?”
+
+ Colleague: “That we were still waiting for confirmation from the supplier. I don't think everyone
+ understood that.”
+
+ Your colleague cannot recall a specific example from the planning meeting. You now understand their
+ main concern: they experienced being interrupted and believe important information was missed. The
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                            7
+
+--- Page 8 ---
+
+ wider pattern remains unclear. Each question filled a gap. Depending on the feedback, ask for a
+ particular example, the behaviour observed, the expected standard or the effect. Check your
+ understanding if necessary: “So you're concerned that I cut off information we needed?” You need
+ enough detail to understand, not an interrogation.
+
+ Evaluate the information
+ Now consider what the feedback actually establishes.
+
+ Information received / What you can reasonably conclude
+ You spoke before your colleague finished in yesterday's review. | You remember doing this. It is a
+ specific observation you recognise.
+
+ Your colleague did not get to explain the supplier issue. | They are well placed to describe their
+ experience and what they wanted to communicate.
+
+ They believe other people did not understand the issue. | Possible, but you do not yet know what the
+ other attendees understood.
+
+ You dominate meetings. | A wider interpretation. One recognised example and another unclear
+ example do not establish a general pattern.
+
+ Consider whether the person has relevant knowledge or experience. Your colleague can describe their
+ own experience, but may not know how everyone else experienced the meeting.
+
+ The meeting was running late, which helps explain why you interrupted. But it may still have
+ prevented your colleague from making a useful point.
+
+ You do not need to investigate every comment. If the issue matters and you remain unsure, ask
+ another colleague what they have noticed.
+
+ You can take the interruption seriously without accepting the wider judgement that you dominate
+ meetings. Consider giving people more room to contribute and notice whether it helps. You might
+ finish by saying, “I understand what you're getting at now. I'll think about it.” This acknowledges the
+ information without committing you to change. You can decide later what it warrants.
+
+ Think about your own experience. Can you recall feedback that you initially disagreed with but later
+ found contained something useful? What helped you see it differently?
+
+ Feedback may not always arrive when you need it. If you have a useful reason to ask for another
+ person's perspective, choose someone who can know and ask about a specific part of your work. Then
+ use the same understanding, clarification and evaluation approach.
+
+ Optional support — asking for feedback when needed
+ Sometimes you need information that will not arrive unless you ask. You may want to understand
+ whether a new approach is helping, why something is difficult or what you should keep doing. Start
+ with the information needed, not a request for approval.
+
+ “Any feedback?” leaves the other person to search for something to say. They may offer reassurance
+ or whatever is easiest to remember. Connect three things:
+
+ What you need to understand / Who could help? / What to ask
+ Whether you leave room for contributions. | Someone who attended the relevant meetings. | What did
+ you notice about people's opportunities to finish their points when I was leading the discussion?
+
+ Whether your handover was easy to use. | The colleague who picked up the work. | What made the
+ handover easy or difficult to use?
+
+ Choose someone with relevant knowledge, observation or experience who can reasonably provide a
+ candid answer. Explain what you want to understand so it is easier for them to offer useful detail.
+
+ If they reply, “It was fine,” ask a balanced follow-up: “What, if anything, helped or hindered you? Can
+ you give me an example?” There may be no difficulty to report. If they identify one, hear it out rather
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                        8
+
+--- Page 9 ---
+
+ than immediately defending your work. Use the same clarification and evaluation approach as when
+ feedback arrives unexpectedly.
+
+ Optional technique — arranging an observation in advance
+ Read this guidance before requesting an advance observation. An agreed observation can help when
+ you want information about an upcoming task that you could not easily obtain otherwise.
+
+ Choose a willing colleague who can observe the relevant work. Agree one or two observable aspects,
+ what they can realistically notice and when you will talk afterwards. Respect workload, confidentiality,
+ customer and workplace restrictions; do not ask someone to assess your character or watch work they
+ cannot properly observe.
+
+ For example, before a project review, you might ask a colleague who is already attending: “Could you
+ notice whether I start speaking again before people have had a chance to answer my questions? Could
+ we talk for five minutes afterwards?”
+
+ Afterwards, they say you generally allowed time, but twice started suggesting your own answer almost
+ immediately. Ask for a specific example. They recall the delivery-risk discussion, when they were about
+ to mention a supplier issue but you started listing risks yourself. Ask what effect they experienced,
+ when people did have time and whether anything else stood out.
+
+ The agreed focus may influence what they notice. Their account is partial: separate observations from
+ conclusions, consider contrary examples and use the receiving-feedback approach to decide what the
+ information warrants.
+
+ 4.4 Putting feedback to use
+ Consider what feedback warrants, adapt to the situation and carry useful learning into your next real
+ application.
+
+ Decide what the information warrants
+ Once you have understood and evaluated feedback, decide what, if anything, it gives you reason to do.
+ Different parts of the information may warrant different responses.
+
+ Response / When it makes sense
+ Reinforce | Something effective is worth continuing.
+
+ Adjust | There is a clear reason for a feasible change.
+
+ Test | A possible change looks promising, but its value remains uncertain.
+
+ Clarify | Meaning or expectations remain unclear.
+
+ Investigate further | More evidence or another perspective would help.
+
+ Take no action | The information does not warrant further effort or change.
+
+ Use another route | Different authority, support or an organisational process is needed.
+
+ Return to the project meetings. You have a recognised example of interrupting someone and a
+ question about whether this happens more generally. You do not need to stop contributing or accept
+ the label “dominating”. Instead, you decide to test giving people more time to respond before offering
+ your own answer.
+
+ At the next review you pause after asking about delivery risks. A colleague raises a dependency you
+ had not considered. Another says they had more room to contribute, and the meeting finishes on time.
+
+ These are encouraging signs, not proof that the adjustment always works or caused every
+ improvement. Different agendas or people may affect the result. Continue testing in comparable
+ situations where useful.
+
+ Deciding on an adjustment and establishing whether it helps are different things. A useful test involves
+ a specific change, a real opportunity to try it and evidence of what happened.
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                         9
+
+--- Page 10 ---
+
+ Adapt to the situation
+ A clear, low-consequence issue may require a brief comment. Ambiguous evidence, different
+ communication expectations, a strained relationship, status differences or significant consequences
+ may require more care, inquiry or another route. Reinforcing feedback is not automatically easy, and
+ developmental feedback is not automatically difficult.
+
+ Feedback cannot resolve everything. If colleagues have never agreed what a handover should contain,
+ establishing a shared requirement with the process owner may help more than repeated comments. A
+ legitimate work instruction or safety requirement is not simply optional feedback. An immediate
+ operational or safety issue requires the appropriate immediate response. Use the boundaries
+ explained earlier rather than relying on a better conversation to resolve serious concerns.
+
+ Recognise useful feedback
+ In the late-change example, a colleague may disagree with your original explanation but reveal a
+ better way to communicate likely changes. Polite agreement without clearer information may achieve
+ less.
+
+ Distinguish what you did, what information became available, how the other person responded, what
+ was decided and what happened in the work afterwards. A well-handled exchange may not produce
+ cooperation; an agreeable conversation may not produce useful learning. The practice area provides
+ further support for making these judgements.
+
+
+ 5. From understanding to application
+ Understanding the approach is an important starting point, but it is through using it in your everyday
+ work that you will develop the ability and confidence to handle feedback more effectively and realise
+ the benefits of using it well.
+
+ Reconnect with your reason for developing
+ So far, you have explored what makes feedback useful, how it relates to your own work and what
+ becoming better at giving and receiving feedback could mean for you. Perhaps you want to feel more
+ confident raising something that matters, make better use of feedback from others, improve a working
+ relationship or reduce some of the frustration that comes from people not understanding one another.
+
+ Return to your reason for developing in Section 3. Keep your own reason in mind when choosing
+ opportunities to practise and making time for reflection.
+
+ The next part of your development journey is about turning that intention into reality. Rather than
+ undertaking a separate set of development exercises, you will use the situations, tasks and
+ interactions that are already part of your working day as opportunities to develop.
+
+ You will do this in two periods: around two weeks to develop your ability and confidence, followed by
+ around four weeks to continue developing and pay more attention to what useful feedback achieves.
+ Review your progress as you go; allow more time if your opportunities are limited.
+
+ Throughout both periods, you will work on giving and receiving feedback in parallel. You can develop
+ both as suitable opportunities arise in your everyday work, rather than completing one before starting
+ the other.
+
+ Developing your ability to use feedback effectively
+ During the first period, you will practise giving and receiving feedback in manageable situations. By
+ trying out the approach, reflecting on your experiences and learning from them, you will become more
+ familiar with it, recognise what you are doing well and identify what you could do differently.
+
+ The aim is to become more capable and confident in using feedback as a natural part of your everyday
+ work.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                       10
+
+--- Page 11 ---
+
+ Using feedback to make a difference in your work
+ During the second period, you will continue developing your ability whilst also paying more attention to
+ what your use of feedback is achieving. Is it helping you and your colleagues work better together? Is it
+ helping you identify improvements, reinforce what works or address difficulties more effectively?
+
+ Whilst you will need to set aside some time to prepare and reflect, the development itself will largely
+ take place through your normal work. The longer-term aim is for using feedback effectively to become
+ part of how you work, rather than something you do because you are following a development guide.
+
+
+ 6. Prepare for practice
+ Before you start your practice period, take some time to think about what you particularly want to
+ improve and where you could practise it in your everyday work.
+
+ What to do
+ • Prepare to give feedback: identify your focus, opportunities and a personal reminder.
+
+ • Prepare to receive feedback: do the same, using naturally occurring opportunities or asking for
+   information when useful.
+
+ • When both are prepared, organise your practice period and put the reviews in your calendar.
+
+ You will prepare for both giving and receiving feedback. In each area, identify what you want to work
+ on, consider suitable opportunities to practise and refresh your understanding of the approach where
+ necessary. You do not need to try to improve everything at once. Focusing on particular aspects of
+ giving and receiving feedback can help you make more effective use of your practice opportunities.
+
+ Keep the Feedback Quick Guides close at hand for your everyday work. Use the fuller explanations and
+ examples in Section 4 if you need more support.
+
+ 6.1 Prepare to give feedback
+ Refresh your understanding, choose what you particularly want to improve, identify suitable
+ opportunities in your everyday work and decide what to keep in mind. Record your three short
+ conclusions, using your original development focus as a starting point.
+
+ Refresh your understanding
+ Make sure you understand the purpose of each element of SBE. The aim is to use each element
+ effectively and exercise good judgement, not simply remember the steps.
+
+ • Situation: Identify the specific situation.
+
+ • Behaviour: Describe what the person actually did, without making assumptions.
+
+ • Effect: Explain the difference it made.
+
+ Consider whether feedback is appropriate and be receptive to the other person's perspective. Revisit
+ Section 4.2 if useful.
+
+ Decide what you want to work on
+ Think about how you currently give feedback. You might want to become better at recognising
+ feedback opportunities, describing behaviour clearly, explaining the effect, initiating feedback
+ conversations, exploring the other person's perspective or handling unexpected reactions.
+
+ What would you particularly like to become better at when giving feedback?
+
+ Identify opportunities to practise
+ Look ahead at your work over the coming weeks. Choose manageable situations where feedback could
+ be useful without unnecessary pressure or risk. A good starting point is often to use SBE to give
+ positive feedback. It helps you practise whilst helping colleagues understand what works and why.
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                      11
+
+--- Page 12 ---
+
+ Consider shared tasks, handovers and everyday interactions. For example: “Your handover clearly
+ identified the outstanding tasks, which meant I could get started straight away.”
+
+ If you are having difficulty finding opportunities, consider asking your supervisor or a trusted colleague
+ to help identify or create suitable opportunities.
+
+ Where could you practise giving feedback in your everyday work?
+
+ Prepare to make use of these opportunities
+ Prepare for opportunities you can anticipate. During your normal work, pay attention to behaviour and
+ its effect.
+
+ What will you particularly need to keep in mind when practising giving feedback?
+
+ Keep your three conclusions and quick guide readily available during your practice period.
+
+ 6.2 Prepare to receive feedback
+ Refresh your understanding, choose what you particularly want to improve, identify suitable
+ opportunities and decide what to keep in mind. Record your three short conclusions, using your
+ original development focus as a starting point.
+
+ Refresh your understanding
+ Focus on managing your initial reaction and understanding the feedback before judging it.
+ Understanding does not mean agreeing.
+
+ • Understand: Hear what the person is saying.
+
+ • Clarify: Ask questions where necessary.
+
+ • Evaluate: Consider the evidence and relevance.
+
+ • Respond appropriately: Decide what, if anything, to do with the feedback. You can do this
+   afterwards.
+
+ Revisit Section 4.3 if useful.
+
+ Decide what you want to work on
+ Think about how you currently receive and make use of feedback. You might want to become better at:
+
+ • Managing your initial reaction to feedback.
+
+ • Listening without immediately explaining or defending your actions.
+
+ • Asking questions to get beyond general or vague comments.
+
+ • Recognising what is useful in feedback, even when you do not agree with everything said.
+
+ • Making better use of positive feedback by understanding what you did well.
+
+ • Turning useful feedback into something you can act on.
+
+ • Obtaining useful information when you need another perspective.
+
+ What would you particularly like to become better at when receiving feedback?
+
+ Identify opportunities to practise
+ How often you receive feedback will depend partly on the nature of your work and the feedback
+ culture in your workplace. Use naturally occurring opportunities. If these are limited, you may also be
+ able to ask for information that would help you.
+
+ Pay attention to feedback that arises naturally during your working day and use these opportunities to
+ practise the approach.
+
+ If you receive little feedback, or would like feedback on something specific, consider: What would you
+ like to understand better about your work? Who could provide useful feedback? What could you ask
+ them, and when?
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                        12
+
+--- Page 13 ---
+
+ For example, after explaining a task to a colleague, ask: “Which parts of my explanation were easy to
+ follow, and where, if anywhere, would more detail have helped?”
+
+ You could also ask someone beforehand to observe a specific aspect of an upcoming task and give you
+ feedback afterwards. Read the optional technique, Arranging an observation in advance, in Section 4.3
+ before making the request.
+
+ Where could you find or create opportunities to practise receiving feedback?
+
+ Prepare to make use of these opportunities
+ You might want to remind yourself to give yourself a moment before responding, ask for an example if
+ something is unclear or avoid deciding immediately whether you agree.
+
+ What will you particularly need to keep in mind when practising receiving feedback?
+
+ Keep your conclusions and quick guide readily available during your practice period.
+
+ 6.3 Organise your practice period
+ Over the next two weeks, use opportunities to practise both giving and receiving feedback during your
+ normal work.
+
+ What to do
+ • Use genuine opportunities, reflect briefly and retain useful conclusions.
+
+ • Plan a 10–15 minute review after your first week and a 20–30 minute review at the end of the
+   practice period. Put the reviews in your calendar now.
+
+ • If a weekly review and the end-of-period review coincide, complete only the latter.
+
+ During your working day, apply the approach when suitable opportunities arise. Take a few minutes
+ afterwards to reflect. Note down your main takeaways or conclusions.
+
+ Notice → Apply → Reflect → Adjust → Apply again
+
+ Each experience is an opportunity to learn. Use what you discover to make your next application more
+ effective.
+
+ Making the most of your practice
+ Use genuine opportunities rather than trying to achieve a particular number of feedback exchanges.
+ You do not need to spend equal amounts of time on giving and receiving feedback. Reflect whilst the
+ experience is still fresh. Record what you want to remember or use next time, rather than
+ documenting the entire exchange.
+
+ At the end of each week, spend 10–15 minutes reviewing your experiences of giving and receiving
+ feedback and deciding what to focus on next. Looking across several experiences can help you
+ recognise what is becoming easier, what you are doing well and what still needs attention. Use these
+ conclusions to guide your practice during the following week.
+
+ At the end of the practice period, spend 20–30 minutes reviewing your development and planning how
+ to continue.
+
+ Two weeks is a recommended starting point, not a deadline. Your development will depend on the
+ opportunities available and how your ability and confidence progress. If you have had too few
+ opportunities to practise, you may need more time. If the weekly review and end-of-period review fall
+ together, use the end-of-period review instead.
+
+ Put your weekly review and end-of-period review into your calendar now. These are review prompts,
+ not deadlines. Choose dates and times that suit your work; change them if needed.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                      13
+
+--- Page 14 ---
+
+ 7. Practise and improve
+ 7.1 Practise and reflect
+ Use suitable opportunities during your normal work to practise giving and receiving feedback.
+
+ What to do
+ • Use your practice focus and Quick Guides when useful.
+
+ • After an experience worth learning from, consider the reflection questions and keep your main
+   conclusions.
+
+ • Review your week and, at the end of the practice period, review your development so far. Use what
+   you discover to guide further practice.
+
+ Before practising, revisit your giving and receiving focus, opportunities and personal reminders from
+ Section 6. After your first weekly review, also bring forward your latest review conclusions.
+
+ Reflect and learn
+ After practising the approach, take a few minutes to reflect on your experience.
+
+ • What happened?
+
+ • What did you learn?
+
+ • What will you keep or do differently next time?
+
+ Note whether you were practising giving or receiving feedback, and the date. A few sentences are
+ enough. Record what is worth keeping, not every exchange. Keep your reflections together so you can
+ look across them later.
+
+ Optional support with reflecting on giving feedback
+ Use the questions that help you learn from your experience; you do not need to answer them all.
+ Record only the conclusions worth keeping.
+
+ Recognising the opportunity
+ • What prompted you to give feedback? Looking back, was it useful?
+
+ • Was the timing and situation appropriate?
+
+ Using SBE effectively
+ • Did you make it clear which situation you were referring to?
+
+ • Did you describe what the person actually did, without introducing assumptions or judgements?
+
+ • Did you help the person understand why their behaviour mattered?
+
+ Communicating and interacting
+ • How comfortable were you giving the feedback?
+
+ • Did the other person appear to understand your point?
+
+ • Where appropriate, did you give them an opportunity to share their perspective?
+
+ • How did you handle their response?
+
+ How did the other person respond?
+ We sometimes hesitate to give feedback because we are concerned about how the other person might
+ react or how it might affect our working relationship. Their actual response may be quite different from
+ what we anticipated.
+
+ • How did you expect the person to react? How did they actually respond?
+
+ • Did they appear interested in understanding or exploring the feedback?
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                      14
+
+--- Page 15 ---
+
+ • What did you notice about your subsequent interactions with them, if you have had a chance to
+   observe them?
+
+ • Has the experience changed how you feel about giving feedback in similar situations?
+
+ Base your conclusions on what the person actually said or did, rather than assuming how they felt. An
+ effective feedback conversation does not necessarily mean that the other person agrees with you.
+
+ What did you discover?
+ Did the conversation reveal anything you had not previously understood? Perhaps the other person
+ had information you were unaware of, saw the situation differently or had a reason for behaving as
+ they did. What does this tell you about the assumptions you made beforehand?
+
+ Learning from the experience
+ Think about what you were trying to improve. What did you do particularly well? What could you do
+ more effectively next time? Compared with how you might have handled a similar situation previously,
+ what is becoming easier or more natural?
+
+ Optional support with reflecting on receiving feedback
+
+ Managing your reaction
+ • How did you initially react to the feedback?
+
+ • Did your reaction affect your ability to listen and understand?
+
+ Understanding and clarifying
+ • Did you understand what the person meant?
+
+ • Where necessary, did you ask questions or request examples?
+
+ • Did you discover anything you might otherwise have missed?
+
+ Evaluating and using feedback
+ • What was useful in the feedback?
+
+ • Was the information sufficiently specific, relevant and reliable? What was observed, and what was
+   interpretation?
+
+ • Did the feedback help you recognise something you were previously unaware of? Can you recall
+   other examples that support or challenge what you were told?
+
+ • What might be worth continuing, changing or investigating further? Is there anything you need to
+   understand better before deciding?
+
+ If you asked for feedback
+ • Was the person you asked in a position to provide useful information?
+
+ • Did your question help them provide meaningful feedback?
+
+ • What could you do differently when asking for feedback next time?
+
+ Learning from the experience
+ Think about what you wanted to become better at. What did this experience teach you about your
+ ability to receive and make use of feedback? What is becoming easier or more natural?
+
+ Learning from situations that did not go as expected
+ Not every feedback situation will go as you intended. These experiences can provide useful
+ opportunities to learn.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                      15
+
+--- Page 16 ---
+
+ The other person reacted differently from how you expected
+ Consider how you gave the feedback, whether your point was clear and whether the timing was
+ appropriate. Also consider what you learned from their perspective. Their reaction may have been
+ influenced by factors outside your control. An unexpected response does not necessarily mean you
+ gave the feedback poorly. A pleasant response does not by itself establish that the feedback helped.
+
+ You found it difficult to receive feedback
+ Think about what made it difficult. Was it the content of the feedback, the way it was delivered, your
+ relationship with the person or your immediate reaction? Consider whether there was anything useful
+ in the feedback, even if you were unhappy with how it was communicated.
+
+ You asked for feedback but received little useful information
+ Consider whether the person had enough information to help you and whether your question was
+ specific enough. You might need to ask a more focused question, seek another perspective or arrange
+ an opportunity for someone to observe your work.
+
+ You missed an opportunity or did not use the approach
+ What got in the way? Did you only recognise the opportunity afterwards? Were you uncertain about
+ what to say, or did you have a good reason for not giving feedback? Think about what might help you
+ recognise or handle a similar situation next time.
+
+ You are not finding suitable opportunities to practise
+ Revisit the opportunities you identified during preparation. Consider whether there are other situations
+ in your everyday work or whether a trusted colleague or supervisor could help you identify
+ opportunities. Give yourself more time if necessary rather than forcing unsuitable feedback
+ conversations.
+
+ Worked examples of applying, reflecting and learning
+ Notice an opportunity → Apply → Reflect → Adjust and apply again
+
+ Example — giving feedback
+ Development focus: Sam wants to become better at giving specific positive feedback rather than
+ simply thanking people.
+
+ First application: A colleague helps Sam identify an error before some work is sent to a customer. Sam
+ says, “Thanks for your help with that. Great job.” Reflecting afterwards, Sam realises that although the
+ appreciation was genuine, the feedback did not explain what the colleague had done well or why it
+ mattered.
+
+ Sam's reflection: I remembered to give positive feedback, but it was still quite general. Next time, I
+ want to explain the specific behaviour and its effect.
+
+ Further application: A few days later, another colleague provides a particularly clear handover. This
+ time, Sam says: “In your handover this morning, you clearly marked the tasks that were still
+ outstanding. That meant I could get started without having to check what had already been done.”
+
+ Sam's reflection: I managed to include all three elements of SBE without making the conversation
+ overly formal. It felt more useful than just saying thanks. I want to keep practising this so it becomes
+ more natural.
+
+ Progress so far: Sam is beginning to recognise the difference between general appreciation and
+ specific, useful positive feedback. The next step is to become more consistent in using the approach.
+
+ Example — receiving feedback
+ Development focus: Anna wants to become better at getting useful information from feedback rather
+ than taking comments at face value.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                         16
+
+--- Page 17 ---
+
+ First application: A colleague tells Anna that some instructions she provided were difficult to follow.
+ Anna initially feels that the instructions were clear. Instead of explaining why, she asks which part was
+ difficult to understand. She discovers that her colleague understood the individual tasks but was
+ uncertain about the order in which to complete them.
+
+ Anna's reflection: My first reaction was to disagree. Asking a question helped me understand what the
+ actual problem was. I would not have discovered this if I had just defended my instructions.
+
+ Further application: Later that week, Anna explains a different task to another colleague. Afterwards,
+ she deliberately seeks feedback by asking: “Was the order in which I explained the tasks clear, or was
+ anything difficult to follow?” She listens to the response and asks a further question about one part of
+ her explanation.
+
+ Anna's reflection: Asking a specific question helped me get more useful information. I also felt more
+ comfortable exploring the feedback when I had asked for it myself. I want to become better at doing
+ this when feedback comes unexpectedly too.
+
+ Progress so far: Anna is becoming more effective at clarifying feedback and obtaining useful
+ information, both when feedback arises naturally and when she actively seeks it.
+
+ Example — giving developmental feedback
+ Development focus: Daniel wants to become more comfortable raising small issues with colleagues
+ rather than leaving them unresolved.
+
+ Application: A colleague regularly sends Daniel work without including some of the information he
+ needs to complete his part. Daniel has been reluctant to raise this because he gets on well with his
+ colleague and does not want to damage their working relationship. He decides to explain the situation,
+ what information is missing and how this affects his work. His colleague asks him to show an example.
+ They discuss what information Daniel needs and agree on a simple adjustment. His colleague explains
+ that they had not realised the additional work this was creating.
+
+ Daniel's reflection: I was expecting the conversation to be awkward, but my colleague seemed
+ genuinely interested in understanding the problem. Once we started talking about the work itself, it
+ felt quite natural. I had assumed they might take it personally. In this situation, that concern turned
+ out to be unfounded. Being specific and explaining the effect seemed to help. Next time, I want to be
+ less hesitant about raising similar issues, provided the circumstances are appropriate.
+
+ Progress so far: Daniel is not only developing his ability to give feedback clearly. He is also developing
+ confidence and learning to make better judgements about when feedback is worth giving.
+
+ 7.2 Review your week
+ Allow 10–15 minutes. Look across your experiences of giving and receiving feedback over the past
+ week, using your reflections and other relevant experiences.
+
+ Consider what you are learning, what is becoming easier and what to focus on next. Keep your main
+ conclusions and use them during your next applications. If you have not recorded anything, work from
+ the experiences you remember.
+
+ • What are you learning from your experiences?
+
+ • What is becoming easier or more effective?
+
+ • What would you like to focus on next week?
+
+ Note your main conclusions and what you want to keep in mind during your next applications. A few
+ sentences are enough.
+
+ You may recognise small changes in what you notice, how you act or how you feel about using
+ feedback. If opportunities have been limited, consider what would help you find or make use of
+ suitable ones. The development areas below can help you recognise what is becoming easier or more
+ effective and where you still get stuck. They are not steps to complete or competencies to score. Look
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                           17
+
+--- Page 18 ---
+
+ for actual examples, including small changes in skill, judgement, confidence and understanding of
+ others.
+
+ Optional support — recognising your development
+
+ Giving feedback / What development can look like
+ Noticing opportunities | Spot contributions, behaviour and effects that might previously have passed
+ unnoticed.
+
+ Judging when feedback is worthwhile | Recognise when feedback would help, when simple thanks is
+ enough and when it is better not to comment.
+
+ Working out what to say | Identify the relevant situation, observable behaviour and useful effect
+ clearly.
+
+ Using the SBE structure | Use Situation–Behaviour–Effect consciously, drawing on the Quick Guides
+ when useful.
+
+ Learning from responses | Compare the reaction you expected with what happened and adjust your
+ approach without assuming that agreement proves value.
+
+ Becoming more fluent | Give clear feedback with less preparation while retaining specificity and care.
+
+ Adapting to different situations | Adjust timing, tone, inquiry and what you ask for as situations become
+ less straightforward.
+
+ Using feedback naturally and appropriately | Make feedback a useful part of working with colleagues,
+ recognising your responsibilities and limits.
+
+ Receiving feedback
+
+ Receiving feedback / What development can look like
+ Managing your initial reaction | Notice your response and give yourself enough time to understand the
+ feedback before reacting.
+
+ Listening and understanding | Hear the whole point rather than immediately explaining or defending
+ your actions.
+
+ Asking useful questions | Clarify vague comments and ask for relevant examples without turning the
+ conversation into an interrogation.
+
+ Evaluating feedback | Distinguish observations from interpretations and consider evidence, relevance
+ and the source's perspective.
+
+ Making use of feedback | Decide what to continue, adjust, test, investigate further or leave unchanged.
+
+ Obtaining information when needed | Identify what you want to understand, ask someone who can
+ genuinely help and make the question specific.
+
+ Help with identifying what still needs practice
+ Look for patterns: where do you still miss opportunities, fall back into familiar responses or feel
+ uncertain? What makes the situation harder? Distinguish your own use of the approach from other
+ people's reactions and circumstances. Carry forward the aspects that will most help you, rather than
+ trying to improve everything at once.
+
+ Use your conclusions to guide your next applications. Return to this review at the next weekly review
+ point. If it coincides with the end of your practice period, use the end-of-period review instead.
+
+ 7.3 Review your practice
+ Allow 20–30 minutes at the end of the first practice period.
+
+ What to do
+ • Review your original development focus, reflections and weekly conclusions.
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                       18
+
+--- Page 19 ---
+
+ • Consider how your giving and receiving abilities have developed. Record short conclusions for each
+   area, including what still needs attention.
+
+ • Decide whether you have enough useful experience to continue to the next period or would benefit
+   from further practice.
+
+ At this stage, you are not necessarily looking for dramatic changes in your ability. Development often
+ happens through small improvements that build on one another over time. You may be noticing
+ opportunities that you previously overlooked, finding it easier to express yourself, becoming more
+ comfortable understanding and making use of feedback. These are all worthwhile signs of
+ development.
+
+ How has your ability developed?
+ Use examples from your own experiences, whether recorded or not. Consider what you are doing
+ better or more confidently compared with your starting point, and what still requires practice. If you
+ have too little experience to judge an area, leave that conclusion open. The development areas in
+ Section 7.2 can help you recognise your development and identify what still needs practice.
+
+ Giving feedback — what has developed and what still needs attention?
+
+ Receiving feedback — what has developed and what still needs attention?
+
+ Moving forward with your development
+ You do not need to have mastered giving and receiving feedback before moving on. The progress you
+ have made so far provides a foundation for your continued development.
+
+ In the next part of this guide, you will continue practising and refining your approach, whilst paying
+ more attention to the useful difference feedback can make in your work. Keep what you have learned
+ and the areas you still want to develop in mind as you move forward.
+
+ What if I haven't had enough opportunity to practise?
+ If you have had very few suitable opportunities to practise, or are still finding it difficult to use the basic
+ approach, some additional practice may be worthwhile. Identify what would help you make progress,
+ return to your practice area and arrange another review. You do not need to resolve every difficulty
+ before moving on.
+
+
+ 8. Apply in everyday work
+ 8.1 Plan your workplace application
+ Over the next four weeks, continue developing your ability to give and receive feedback and make
+ useful feedback a more natural and intentional part of your everyday work.
+
+ What to do
+ • Revisit your original reason for developing and your conclusions from the first practice period.
+
+ • Consider where feedback could make a useful difference.
+
+ • Continue applying the approach when suitable opportunities arise, thinking more deliberately about
+   what you want to achieve through feedback.
+
+ • Reflect on your experiences and notice any early indications that your use of feedback is helping.
+   Note your main conclusions.
+
+ • Review your progress after two weeks and complete a fuller review of your development after four
+   weeks. Allow approximately 10–15 minutes for your two-week review and 20–30 minutes for your
+   end-of-period review. Put both reviews into your calendar now.
+
+ The aim is to continue developing your ability and establish feedback as a useful part of how you work.
+ You are not expected to demonstrate substantial improvements in workplace performance within this
+ period.
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                            19
+
+--- Page 20 ---
+
+ Think about what you want to achieve
+ Using the approach effectively is important, but it is a means of achieving something rather than an
+ end in itself. Think about what you want to gain personally, and how your own use of feedback can
+ contribute to clearer shared understanding and more constructive ways of working with colleagues.
+
+ • When giving positive feedback: What do I want the person to recognise and continue doing?
+
+ • When giving developmental feedback: What could we understand more clearly about the work we
+   share, or what could work better within our responsibilities?
+
+ • When receiving feedback: What can I understand or use to improve how I work? If I need more
+   information, what would help?
+
+ Being clearer about what you want to achieve can help you decide how best to approach a feedback
+ situation.
+
+ Notice the difference feedback makes
+ Some benefits of using feedback may become apparent quite quickly. Others may only become
+ noticeable through continued application over a much longer period. You might begin to notice that
+ colleagues better understand each other, that small issues are easier to discuss or that feedback helps
+ you identify useful adjustments to your own work. These can be encouraging early indications. Some
+ benefits may only become noticeable through continued application beyond this practice period.
+
+ Looking ahead
+ Revisit your original reason for developing and your conclusions about giving and receiving feedback
+ from your first practice period.
+
+ Thinking back to your original reason for developing, where could making better use of feedback help
+ you achieve what matters to you and make a useful difference in your work? Take a few minutes to
+ consider this before continuing.
+
+ Optional notes — situations or opportunities you want to pay particular attention to.
+
+ Keep working on the aspects of your approach that you identified in your review. In addition, pay
+ attention to what you are trying to achieve and what indications there are that your use of feedback is
+ helping.
+
+ 8.2 Apply and review
+ What to do
+ • Continue using feedback in your everyday work, considering what you want to achieve.
+
+ • Reflect on your experiences and note your main conclusions.
+
+ • After two weeks, complete the progress review below. After four weeks, go to What has changed?
+   for your fuller review.
+
+ Keep your giving and receiving conclusions, opportunities to make a useful difference and, when
+ available, your two-week review conclusions in view. Use the Quick Guides as needed.
+
+ Reflect and learn
+ Take a few minutes to reflect after a feedback experience.
+
+ • What were you hoping to achieve, and what happened?
+
+ • What did you learn about your approach?
+
+ • What indications, if any, suggest that your use of feedback was helpful?
+
+ • What will you keep or do differently next time?
+
+ Note whether you were practising giving or receiving feedback, and the date. A few sentences are
+ enough. Record what is worth keeping, not every exchange. Keep your reflections from this application
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                     20
+
+--- Page 21 ---
+
+ period alongside those from the first period. If something becomes apparent later, add a dated
+ observation to your original reflection.
+
+ Optional support with reflecting on giving feedback
+
+ Your intended result
+ • What were you hoping the feedback would achieve?
+
+ • How well did your approach serve that purpose?
+
+ Your judgement and approach
+ • How well did you judge the opportunity, timing and way of giving feedback?
+
+ • How did you adapt your approach to the person or situation?
+
+ • Did the other person's perspective change your understanding of the situation?
+
+ Learning from the experience
+ • What are you discovering about what makes your feedback useful?
+
+ • What is becoming more natural or easier to handle?
+
+ Optional support with reflecting on receiving feedback
+
+ Making use of feedback
+ • What did the feedback help you understand that you might not otherwise have recognised?
+
+ • How did you decide which parts were useful and what to do with them?
+
+ • What have you continued, adjusted or tested as a result?
+
+ If you needed to ask for feedback
+ • Are you becoming more aware of when another person's perspective could help you?
+
+ • How useful was the information you obtained?
+
+ • Could a different question or source have helped you understand more?
+
+ Learning from the experience
+ • What are you discovering about how to make better use of feedback?
+
+ • How is this influencing the way you work?
+
+ Help with recognising the difference feedback makes
+
+ Immediate indications
+ • Did the feedback help someone understand something more clearly?
+
+ • Did it help reinforce something that was working well or identify a useful adjustment?
+
+ • Did you discover something that changed your understanding of the situation?
+
+ What happens subsequently
+ • Have you noticed anything that suggests the feedback has been useful since the conversation?
+
+ • Has something been repeated, adjusted or handled differently?
+
+ • What might you reasonably expect to notice over time?
+
+ Understanding the difference
+ • What have you actually observed, rather than assumed?
+
+ • What else might have contributed to what happened?
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                               21
+
+--- Page 22 ---
+
+ When things don't go as expected
+
+ Understanding what happened
+ • Was your intended result realistic and appropriate?
+
+ • Was there something about the situation or the other person's perspective that you had not fully
+   appreciated?
+
+ • Was there anything you could have approached differently?
+
+ Deciding how to respond
+ • Would further clarification, a different approach or more time be useful?
+
+ • Is there something you have learned that will help you handle similar situations in future?
+
+ • Are there circumstances outside your influence that limit what feedback can achieve?
+
+ Examples of reflections
+
+ Giving positive feedback — reinforcing effective behaviour
+ I wanted my colleague to recognise how useful it was that she had highlighted the outstanding actions
+ in her handover. She hadn't realised how much time this saved me. I've noticed that she has included
+ similar information in subsequent handovers. I'll continue being specific about what helps me and why.
+
+ Receiving feedback — improving your own work
+ I wanted to understand whether my explanations during team meetings were clear enough. A
+ colleague suggested that I sometimes move on before people have had time to ask questions. I've
+ started leaving more time for questions. It is too early to know whether this is making my explanations
+ more effective, but people have raised a few useful points that might otherwise have been missed.
+
+ Giving developmental feedback — learning when the intended result is not achieved
+ I wanted to improve how we coordinate tasks with another team. The conversation revealed that my
+ colleague was experiencing difficulties getting the information they needed from someone else. I had
+ initially assumed the problem was with their way of working. I now have a better understanding of
+ what is causing the difficulty and can consider a more useful way forward.
+
+ 8.3 Review your progress
+ After two weeks — 10–15 minutes
+
+ Look across your recent experiences and reflections from this period. Earlier reflections remain
+ available if useful. Consider the review questions, including what you have observed and what you still
+ want to develop.
+
+ • How is your use of feedback developing?
+
+ • What indications have you noticed that feedback is making a useful difference?
+
+ • What do you want to focus on over the next two weeks?
+
+ You may not have noticed any effects yet. Consider what you have actually observed and what you
+ might reasonably notice over time. Do not treat the absence of an immediate benefit as evidence that
+ you applied the approach poorly.
+
+ Keep your main conclusions for the next two weeks and use them during your next applications.
+
+ Continue applying and reflecting. At the end of the second application period, complete the review
+ below.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                     22
+
+--- Page 23 ---
+
+ 9. What has changed?
+ Allow approximately 20–30 minutes. Look back across your development journey and recognise what
+ has changed.
+
+ Over the course of this guide, you have explored how to make feedback more useful, developed your
+ ability through practice and worked towards making feedback a more intentional part of your everyday
+ work.
+
+ What to do
+ • Revisit your original development focus and experiences throughout the two application periods,
+   and consider how you have actually used feedback.
+
+ • Compare how you handled feedback before starting this guide with how you handle it now.
+
+ • Use examples from your work to draw conclusions about your development, any useful difference it
+   is making and what still needs attention.
+
+ • Bring these conclusions together in a short personal development summary that you can keep for
+   yourself and, if useful, discuss with your supervisor.
+
+ Remember that development often happens through small improvements that build over time. You are
+ reviewing your progress, not assessing whether you have mastered the capability.
+
+ Your development journey
+ Revisit your original development focus and reason for developing this capability. Review your
+ first-period giving and receiving conclusions, reflections and weekly reviews, together with your
+ second-period reflections and two-week review conclusions.
+
+ Consider how you have actually used feedback
+ Think about your use of feedback over the past six weeks, or the time you have spent on the guide.
+ Have you made use of suitable opportunities to give and receive feedback? Are you making
+ appropriate use of feedback more consistently and intentionally when useful opportunities arise? Have
+ there been opportunities you have not made use of? If so, what has held you back?
+
+ If you have had too few suitable opportunities, leave judgements open where you cannot yet make
+ them. Continue applying when appropriate opportunities arise, and revisit this review when you have
+ more experience.
+
+ Look back and compare
+ With what you understand now, consider how you handled feedback before starting this guide and how
+ you handle it now. Make both judgements from your current perspective. Select one response in each
+ column for each statement. If you have insufficient experience or information to make a judgement,
+ leave that response blank.
+
+ Retrospective comparison: before (looking back) and now. Response options: Rarely, Sometimes,
+ Usually, Consistently.
+
+ Recognising and applying feedback
+ I recognise opportunities where feedback could be useful and make appropriate use of them.
+
+ Before giving feedback, I consider what I want to achieve, what I actually know and whether the
+  feedback is worth giving.
+
+ When giving feedback, I make my point clear, use specific examples and explain why it matters.
+
+ When receiving feedback, I seek to understand and evaluate it before deciding how to respond.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                    23
+
+--- Page 24 ---
+
+ I act on useful feedback, either by continuing what works well or by making and reviewing appropriate
+    adjustments.
+
+ The difference feedback makes
+ The way I give feedback helps create a clearer shared understanding of what is working well or what
+   could work better.
+
+ Through the way I clarify and evaluate feedback, I gain insights that help me improve my work.
+
+ Look at your responses and consider what they tell you about your development. Even relatively small
+ changes can represent worthwhile progress. You may understand what effective feedback looks like
+ better now and consequently judge your earlier ability differently.
+
+ These are reflective judgements, not objective measures of competence. Giving or receiving feedback
+ more often, or obtaining agreement, does not by itself show that your capability has improved. You
+ may not yet have seen much evidence of the difference your use of feedback is making. Some benefits
+ will only become apparent through continued application over time.
+
+ Your personal development summary
+ Use your comparison and examples from your work to bring together what you have learned about
+ your development. A short summary is enough.
+
+ Your summary is a record of what you have gained from this development journey. You can use it in
+ future development discussions, including conversations with your supervisor if you choose to share it,
+ or return to it later to recognise how your ability has continued to develop.
+
+ Consider:
+
+ • What am I doing differently or more effectively when giving or receiving feedback?
+
+ • How is feedback becoming part of how I work?
+
+ • Which examples from my work help me recognise that development?
+
+ • Thinking back to my original reason for developing, what have I gained personally?
+
+ • What useful difference, if any, am I beginning to notice in my work or the work I share with
+   colleagues?
+
+ • What still needs attention as I continue developing?
+
+ Base your conclusions on what you have actually used and observed. Some benefits may only become
+ apparent over time. It is reasonable to conclude that little has changed, or that you have not yet had
+ enough experience to judge some aspects.
+
+ Your development summary. Share only what you are comfortable sharing; avoid identifying
+ colleagues or including sensitive details.
+
+ Optional support with recognising evidence of development
+ Look across your repeated experiences, rather than only your best or most recent examples. Consider
+ where the approach helped, where you missed an opportunity, used only part of it or found that it did
+ not resolve the problem.
+
+ What is becoming more consistent or natural? Where have you adapted your approach to suit a
+ situation? What remains difficult or inconsistent? Improvement in receiving feedback does not
+ necessarily mean that your ability to give feedback has changed.
+
+ Evidence could include understanding something better, avoiding an assumption, making a point more
+ clearly, seeking a more useful perspective, delaying an unhelpful defensive response, reinforcing
+ something that worked or appropriately deciding not to give feedback.
+
+ If few opportunities arose, consider what you were able to learn and what you still need experience of.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                      24
+
+--- Page 25 ---
+
+ Help with recognising indications of value
+ Think about what you wanted to achieve and what happened. Did feedback help you or someone else
+ understand something, continue effective behaviour or identify an adjustment? Have you noticed
+ anything subsequently? What else might have contributed? Distinguish what you have observed from
+ what you hope may happen through continued use.
+
+ Example of a personal development summary
+ I used to avoid raising small issues with colleagues and tended to give general praise. I am becoming
+ more comfortable explaining specifically what has worked or what is causing difficulty. For example, I
+ discussed a handover with a colleague and learnt that we had different expectations about the
+ information needed. We agreed a clearer way of working and the next handover included the missing
+ details. I have also started asking for more specific feedback on my own work. I am not yet sure how
+ consistent these changes are, but I want to continue using feedback purposefully and get better at
+ handling unexpected feedback.
+
+ This is an illustration, not an expected level of progress. Your summary should reflect your own
+ experience.
+
+ Optional: ask someone who has supported your development
+ If someone has known what you are working on, ask what they have noticed. They may have seen a
+ change that is hard for you to judge yourself, or they may not have noticed anything, which is also
+ useful information. Their perspective is an additional source of evidence, not an assessment. Use it to
+ help refine your conclusions if useful.
+
+ Take a moment to recognise the time and effort you have invested in your development. Whatever
+ your starting point, the understanding and experience you have gained can provide a useful
+ foundation for continued development.
+
+
+ 10. What comes next?
+ You are reaching the end of this structured development guide. Take some time to decide what you
+ need from here.
+
+ What to do
+ • Revisit your development summary.
+
+ • Consider whether your ability to give and receive feedback is sufficient for your current role and
+   responsibilities.
+
+ • Decide what you need to maintain or develop further and how you will do this.
+
+ • If further development is needed, arrange a short review.
+
+ Recognise when your capability is good enough
+ Developing a capability does not mean continually striving to improve it. There comes a point when
+ you can apply a capability effectively and consistently enough to meet the demands of your role. If you
+ have reached that point, your focus can shift from deliberate development to maintaining your ability
+ through continued use in your everyday work.
+
+ If there are aspects you still need to develop, consider whether it would be useful to:
+
+ • Consolidate your ability through continued practice.
+
+ • Apply feedback in a wider range of situations.
+
+ • Develop your ability to handle more demanding situations within your responsibilities.
+
+ • Work on a particular aspect of giving or receiving feedback.
+
+ What will you focus on from here?
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                        25
+
+--- Page 26 ---
+
+ If you are continuing your development
+ Arrange a short review in your calendar for a few weeks from now. At that review, consider:
+
+ • What have I been doing?
+
+ • What is becoming more consistent, and what still needs attention?
+
+ • What useful difference am I noticing?
+
+ • What will I continue or adjust?
+
+ Keep the Feedback Quick Guides accessible and use them whenever they are helpful.
+
+ Revisit your development needs as your work changes
+ Your current level of capability may be sufficient for the work you do today. However, changes in your
+ role, responsibilities, working relationships or the demands placed upon you may require you to apply
+ feedback in new or more challenging situations. When these changes occur, consider whether your
+ existing capability is still sufficient or whether there are particular aspects you need to develop further.
+ You can return to relevant parts of this guide whenever they would help you do that.
+
+
+ Feedback Quick Guides
+ Giving useful feedback
+ Make it worthwhile, clear and constructive.
+
+ Step back
+ • What would this help achieve?
+
+ • What do I know, rather than assume?
+
+ • Is feedback worth giving now?
+
+ • Is this the right time, person and route?
+
+ Make the point clear — SBE
+
+ A structure for your message / Question
+ S — Situation | Which specific moment or task?
+
+ B — Behaviour | What did the person actually do?
+
+ E — Effect | What was the effect?
+
+ Make it an exchange
+ • Invite their perspective where useful.
+
+ • Reinforce what worked, or explore a useful next step.
+
+ • Adapt; don't force agreement.
+
+ After a feedback situation
+ What happened? What did I learn? What will I keep or change next time?
+
+ Use the guide flexibly. Apply your judgement.
+
+ Receiving feedback
+ Understand first. Decide what is useful.
+
+ Understand
+ Give yourself a moment. Hear the whole point before judging. Understanding is not agreement.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                         26
+
+--- Page 27 ---
+
+ Clarify
+ Ask for an example, the meaning or the effect if it is unclear.
+
+ Evaluate
+ Observation or interpretation? Is the source credible and the information relevant?
+
+ Respond appropriately
+ Continue, adjust, test, clarify, investigate further or take no action. You can decide later.
+
+ Need more information?
+ Ask someone with relevant knowledge a focused question.
+
+ After a feedback situation
+ What happened? What did I learn? What will I keep or change next time?
+
+ Use the guide flexibly. Apply your judgement.
+
+ Quick reflection after practice
+ Learn from a real attempt.
+
+ 1. What did I try?
+ What was the situation? What was I trying to do?
+
+ 2. How well did I apply it?
+ What did I do well? What was difficult or did I miss?
+
+ 3. What happened?
+ What response or effect did I notice? What else may have influenced it?
+
+ 4. What will I keep or change?
+ What did I learn? What will I do differently or repeat?
+
+ Main takeaway
+ Keep one useful conclusion for your next attempt. Think it through. Write only if it helps. A
+ disappointing result can still teach you something.
+
+
+ Sources
+ This guide draws on the Make Feedback Useful Knowledge Asset Record, which brings together
+ research on giving, receiving, seeking and evaluating workplace feedback. The practical guidance is a
+ synthesis, rather than a single published feedback model. The sources below are selected foundations
+ for that guidance; they do not validate this workbook as an intervention.
+
+ Anseel, F., and Sherf, E. N. (2025). A 25-Year Review of Research on Feedback in Organizations: From
+ Simple Rules to Complex Realities. Annual Review of Organizational Psychology and Organizational
+ Behavior, 12, 19–43.
+ https://doi.org/10.1146/annurev-orgpsych-110622-031927
+
+ Kluger, A. N., and DeNisi, A. (1996). The effects of feedback interventions on performance: A historical
+ review, a meta-analysis, and a preliminary Feedback Intervention Theory. Psychological Bulletin,
+ 119(2), 254–284.
+ https://doi.org/10.1037/0033-2909.119.2.254
+
+ Anseel, F., Beatty, A. S., Shen, W., Lievens, F., and Sackett, P. R. (2015). How Are We Doing After 30
+ Years? A Meta-Analytic Review of the Antecedents and Outcomes of Feedback-Seeking Behavior.
+ Journal of Management, 41(1), 318–348.
+ https://doi.org/10.1177/0149206313484521
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                         27
+
+--- Page 28 ---
+
+ Ilgen, D. R., Fisher, C. D., and Taylor, M. S. (1979). Consequences of individual feedback on behavior in
+ organizations. Journal of Applied Psychology, 64(4), 349–371.
+ https://doi.org/10.1037/0021-9010.64.4.349
+
+ Kinicki, A. J., Prussia, G. E., Wu, B. J., and McKee-Ryan, F. M. (2004). A covariance structure analysis of
+ employees’ response to performance feedback. Journal of Applied Psychology, 89(6), 1057–1069.
+ https://doi.org/10.1037/0021-9010.89.6.1057
+
+ Katz, I. M., Rauvola, R. S., and Rudolph, C. W. (2021). Feedback environment: A meta-analysis.
+ International Journal of Selection and Assessment, 29(3–4), 305–325.
+ https://doi.org/10.1111/ijsa.12350
+
+ Center for Creative Leadership (2025). Use Situation-Behavior-Impact (SBI) to Understand Intent.
+ Practitioner guidance supporting specific descriptions of behaviour and impact, with inquiry into the
+ other person’s perspective.
+
+
+
+
+MAKE FEEDBACK USEFUL • AI FACILITATOR REFERENCE • PERSONAL USE ONLY                                            28
